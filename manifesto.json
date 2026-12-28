@@ -1,16 +1,16 @@
 {
-"versao": 6,
-"nome": "1.35",
+"versao": 7,
+"nome": "1.4",
 "data": "2026-12-28",
-"nota": "Pedro de cabelo vermelho com pontas pretas; golpe do I que acerta de longe gasta 40% da barra (Granger, Corey, Wonder e Pedro); som do menu ajustado",
+"nota": "Personagem novo: Ao Shiro, o mago do Codex, com forma límbica e duas ults",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"ae290eb73f5c61a307211b4c3320b41ec07223bd29927e519ede1b9f50589d3d",
-7000
+"6a456d0a1392331e64456e8f2afa1528d214e07776751cd58d3720963abfc1a1",
+7637
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -19,6 +19,34 @@
 "LICENSES.txt": [
 "632f784eaf60d63e1ba710ac0b095946e312a6ad3f7ecedc73e6cd0c503aad0f",
 42647
+],
+"chars/AoShiro/AoShiro.air": [
+"80326e7a51290c7456b7b8b1fe2b2a1d948db151a8f7d818808816f36ecd999f",
+67606
+],
+"chars/AoShiro/AoShiro.cmd": [
+"82cf30517c97e6f89ffeb3dd60bd2cbba62c2af50613783adf2abfcb8710a983",
+20623
+],
+"chars/AoShiro/AoShiro.cns": [
+"e49f95c4ad39868e189bc75c19f8f4cf39e221ad6e33dd6a30e9441b8ff8243d",
+238047
+],
+"chars/AoShiro/AoShiro.def": [
+"4d1137a5494d824ba16be9185ccf8f3b6236d949769cde2d320022c8a5a9ed57",
+466
+],
+"chars/AoShiro/AoShiro.sff": [
+"6b0fe52342b858a29f84afabd7ae2acc6cc4f346c4f0de73a15ff925c9f8f391",
+1247268
+],
+"chars/AoShiro/AoShiro.snd": [
+"56f47b5e8996bf209538d24e271e56309fdaacba0d29e3bf3cdb47f4dea08af9",
+9534244
+],
+"chars/AoShiro/common1.cns": [
+"3e30d29e3b70de657f9a9c6e928401b8e04429e0a120d50375d6092c94d51e2d",
+46023
 ],
 "chars/Corey/1.act": [
 "f2e99a11854086b186cf6073eb1c1c0278466f86250e7cb1a800cdd5c8298155",
@@ -729,11 +757,11 @@
 1744910
 ],
 "data/brinks/select.def": [
-"faa8c553db330ce75a6dc0313476be7982e0e7461183c6b037db1052016298f8",
-1270
+"8fb7cb60c4ad3f6e32ff8252a4b2267c68f4035eef26a2deabe91c8385b7a57f",
+1319
 ],
 "data/brinks/system.def": [
-"c2e7b8c552df27123a2c2a9c002dfe0f164dcfddf56a8e29d52b0411a006b1bb",
+"0be849ff1c787e4ac5e405f15c6699e10b90bd7a9c2be66a85d4a24a20e5b1e3",
 20462
 ],
 "data/brinks/system.sff": [
