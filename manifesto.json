@@ -1,10 +1,10 @@
 {
-"versao": 1,
-"data": "2026-12-27",
-"nota": "Primeira versão no Ikemen GO",
+"versao": 2,
+"data": "2026-12-28",
+"nota": "Acentos do Pedro, tela de continuar e launcher",
 "launcher": [
-"0e0ef1ec2a121c41db2dbe19fe55f75c05bc3d64be3137de012db919c2eae1ba",
-25171048
+"5e714588289253c43e34e47f258fdf6886ddef82a339dc56853f40ef6eb1bb17",
+25170860
 ],
 "arquivos": {
 "COMANDOS.txt": [
@@ -332,8 +332,8 @@
 365004
 ],
 "chars/Pedro/pedro.cns": [
-"d55c7850b79b7245d989d2f256430e6a413472d14da8cbaf6b1141c159c5e75a",
-128843
+"f7ce46e2a5dbc3d047b38a8c14cb4c8278f5b2f159274a3ef68ee7c205d65fa8",
+128846
 ],
 "chars/Saber/1.act": [
 "ee9398d1a1e47d19d6ebdd21ac6a1383f2f8cd3d9adb8d2b8e129509d0d26187",
@@ -732,8 +732,8 @@
 1405
 ],
 "data/brinks/system.def": [
-"de430dc21fed06bc8ac09a6de9aecbad059e3d3807c1baac52ec24b92fa4cde7",
-20410
+"5d5d05c73773bf90d966f330be3cc9fce613c0a0023c59666432840f5d482e0c",
+20462
 ],
 "data/brinks/system.sff": [
 "0a4e30f4d346baf6fd0789f4d4c3437a91ce8fb37c97553a379628028c22dc15",
