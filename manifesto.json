@@ -1,16 +1,16 @@
 {
-"versao": 7,
-"nome": "1.4",
+"versao": 8,
+"nome": "1.5",
 "data": "2026-12-28",
-"nota": "Personagem novo: Ao Shiro, o mago do Codex, com forma límbica e duas ults",
+"nota": "Personagem novo: D.Z, o cientista da armadura Prometheus, com a transformação Ultron e duas ults",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"6a456d0a1392331e64456e8f2afa1528d214e07776751cd58d3720963abfc1a1",
-7637
+"c17af294368953e54a274076411832d7d0a1176a9be1dc094349b7125f6f5235",
+8197
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -107,6 +107,34 @@
 "chars/Corey/corey.cns": [
 "cbd418dc2776f30df502429a957532e08e192783b188e20fe4a2b38f4b4781da",
 289667
+],
+"chars/DZ/DZ.air": [
+"29ed4ded269d39b3a49b2f8f26551f399f9e96f73ca476cca88b93db5211b1aa",
+65945
+],
+"chars/DZ/DZ.cmd": [
+"1abf44b7a4b3c4192a45e0ef29c34a3c52630fbddbec5beba7d8700d97e9c013",
+23645
+],
+"chars/DZ/DZ.cns": [
+"365b239d2080592e125703f1a48c4d2b7c2f401c8868fce073fab1e88956e2e9",
+210954
+],
+"chars/DZ/DZ.def": [
+"eff9e410bf3c77ae89d68f12a133dffe86f7521d86000018e7bf6a7c8fac04fa",
+292
+],
+"chars/DZ/DZ.sff": [
+"5f6c7cb13de4077627f7b71865b66e2bdc65a7e6318a0c56fd654773ad359ffb",
+4379118
+],
+"chars/DZ/DZ.snd": [
+"e5f7b99c9ed468785fa3521ddb83ec83468e5dbd7e3d79daf1a73cee46999e93",
+4069316
+],
+"chars/DZ/common1.cns": [
+"1b3fa7977d31884d3c7c3475a7238cdc6d463ac61f60a55daedaec757aff54d3",
+43361
 ],
 "chars/Domenico/Domenico.air": [
 "76169c786725ea2b41d9ccdcd94bf046a9e3bc3b8dd006f16f0f55220c2f72ec",
@@ -757,8 +785,8 @@
 1744910
 ],
 "data/brinks/select.def": [
-"8fb7cb60c4ad3f6e32ff8252a4b2267c68f4035eef26a2deabe91c8385b7a57f",
-1319
+"cc8e96187fa4de7bd50e50426d421bf07aef28542caa68f7c5a522a1d20d8b1b",
+1367
 ],
 "data/brinks/system.def": [
 "0be849ff1c787e4ac5e405f15c6699e10b90bd7a9c2be66a85d4a24a20e5b1e3",
