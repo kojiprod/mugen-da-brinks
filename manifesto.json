@@ -1,0 +1,1467 @@
+{
+"versao": 1,
+"data": "2026-12-27",
+"nota": "Primeira versão no Ikemen GO",
+"launcher": [
+"0e0ef1ec2a121c41db2dbe19fe55f75c05bc3d64be3137de012db919c2eae1ba",
+25171048
+],
+"arquivos": {
+"COMANDOS.txt": [
+"86dfe186c97fbaa90f58c889e05780a0dc7b4412f9bb63eae75ef993bcfd9d34",
+7167
+],
+"Ikemen_GO.exe": [
+"c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
+14512128
+],
+"LICENSES.txt": [
+"632f784eaf60d63e1ba710ac0b095946e312a6ad3f7ecedc73e6cd0c503aad0f",
+42647
+],
+"chars/Corey/1.act": [
+"f2e99a11854086b186cf6073eb1c1c0278466f86250e7cb1a800cdd5c8298155",
+768
+],
+"chars/Corey/2.act": [
+"21d229fffc8243ff96bfcde784b38f240e03ca6f3a20bf09c6378a6084ab1653",
+768
+],
+"chars/Corey/AI.cns": [
+"86649902c96770ec2d75b80865ed913eb2ef3feaa19d1d1b86b61f84ca39669a",
+22682
+],
+"chars/Corey/Corey.air": [
+"0661841a2417ed3cb0797985c3e836b8c0bba385de4e9e16afc865b8069609a8",
+443128
+],
+"chars/Corey/Corey.def": [
+"a97abdf47ebb8f7710cec61ba43e107ac4a11f7de53f72dd49228426b9e0a149",
+454
+],
+"chars/Corey/Corey.sff": [
+"316e5aaa94ccb93219ed76d9ee01d18031ec423959c6c35a43adc8fe17478b30",
+85244270
+],
+"chars/Corey/Motivated.cns": [
+"3a3ef8df87545acc9dc069fb197144bf9f81ab006f79557ed1bcc60f4eaa3af4",
+116651
+],
+"chars/Corey/P2.cns": [
+"c97ed4cc2d4a4ff201bab8717b86aafa0bf0e452ad54a0eadb89add47862a217",
+16681
+],
+"chars/Corey/SKILL.cns": [
+"8923795aa0326635f5864778fea9f84f6e40029308a2f3eb0d6c2650f3932e6c",
+234559
+],
+"chars/Corey/Ultimate.cns": [
+"4139164976819a4a11a89f0adc0728a9cd35e558e6e87a41e84b92d02d2dc370",
+23534
+],
+"chars/Corey/Vernon.cmd": [
+"c91d0de44ab48b86559ff696a796ac2dea06410eb26709bad200f88c31491366",
+23317
+],
+"chars/Corey/Vernon.cns": [
+"2c90a04717aa5d3d8717b7215ec5eeaf345136af32b95c4e204bc99bde3a1148",
+180459
+],
+"chars/Corey/Vernon.snd": [
+"e9c3ec98aa9b4107877835e0592e096acef78de5baf7c387ca16cbc01d367c90",
+67223437
+],
+"chars/Corey/common1.cns": [
+"2a4457367d52d840542d478d1b9801b79edf2fc3d2c36a0b2bbb82b2e668789b",
+65607
+],
+"chars/Corey/corey.cns": [
+"a32fea109e3adbee2fabc5c1d3343f03ddd0eedf85d07c06e0414da4c73a02c1",
+289665
+],
+"chars/Domenico/Domenico.air": [
+"76169c786725ea2b41d9ccdcd94bf046a9e3bc3b8dd006f16f0f55220c2f72ec",
+196135
+],
+"chars/Domenico/Domenico.cmd": [
+"28c8fed84dec103f9d6d474411f25c15a032f0b636b7dfe9154238bbd1e6d6eb",
+22451
+],
+"chars/Domenico/Domenico.cns": [
+"38bae601e42e57e4b9bb1d2ee651f8e1b282af2d29c0adb5cd8b93e7227a9804",
+204396
+],
+"chars/Domenico/Domenico.def": [
+"80180485d6fe00d941f30e6f2a85cbac13b446f3969305e9de5652be6db314ce",
+410
+],
+"chars/Domenico/Domenico.sff": [
+"d3d7a8a1505e49ffbfd4b1aaf55e8ac17d483e19825cedd81741278235679ba0",
+5726294
+],
+"chars/Domenico/Domenico.snd": [
+"5124a5680801ca4929a4d1258ae8bcc398241cdd51d0eb134039853b2ff38f06",
+3668034
+],
+"chars/Domenico/common1.cns": [
+"1b3fa7977d31884d3c7c3475a7238cdc6d463ac61f60a55daedaec757aff54d3",
+43361
+],
+"chars/Evon/1.act": [
+"19a43c4b9f67e18aebd343b7e58313f5974ddaff4bc3b8f460e73b03300e21e3",
+768
+],
+"chars/Evon/Aizen.air": [
+"4e3e84e4f43e7623db71cccd8586bcd82ba8c9a9bd01122466a270b83294f948",
+382880
+],
+"chars/Evon/Aizen.cmd": [
+"572fbb3f933ba6ac293ff453e8749e63319b5f1ab23a2f08a0750e53019e85fa",
+19558
+],
+"chars/Evon/Aizen.cns": [
+"9d30af9f81f3d8e1666085b2f3e0a6fe006135fe774b2f43df3e10d2e6998b4c",
+65426
+],
+"chars/Evon/Aizen.snd": [
+"0eac0340421cdb8a91895cddf5492e1c55a0990a58a3c4dd5188a5236cd886bb",
+43442154
+],
+"chars/Evon/Especials.cns": [
+"b71fd4461623d0758c6dbe4b45f71e890887c4e480a23c8604b77d4ab3daa286",
+56374
+],
+"chars/Evon/Evon.def": [
+"19cbf9dab92ce5abff357c44470566ac0a209c06c360bc61c1575a65bfb81da7",
+868
+],
+"chars/Evon/Evon.sff": [
+"ee0d61d102d8aedb6a45202470af801a457f38ca553f4f19a2823a2a99a59760",
+88055954
+],
+"chars/Evon/Final Form.cns": [
+"0ae6ce4890997e982f7a1ab82dac0f0e8afeee9cefbb05af2ac227c33f4affc5",
+105271
+],
+"chars/Evon/Hogyoku.cns": [
+"c606037483d1da61c6fd3e8046fe4be3d2a4cafa4d4fe3f02aa7ee2f9e34af45",
+109486
+],
+"chars/Evon/IA.cns": [
+"bc3655409a34f9ccc5864bd3ec2f137273c33e4045d401c99e248f8ddd96a7c5",
+27041
+],
+"chars/Evon/Supers.cns": [
+"326cac0f3b1d12eaa5affe0dc47b79a4a44033a53e36593589f301d52a80bd7a",
+55787
+],
+"chars/Evon/common1.cns": [
+"b0e0f80bbeb6f6ac6adaf50fd3e07784076cb0d816f7ec26808dd78e55ecb079",
+50148
+],
+"chars/Evon/evon_bh.cns": [
+"9b175efa424a634dbb82761ff5a18e33fec692ecefe32dc68f3d9ddd2ea25309",
+8351
+],
+"chars/Evon/evon_extra.cns": [
+"31eca3349b13417b32aa43540c5a91e0496040e8aac85be82a6daaaf841e2d25",
+6784
+],
+"chars/Evon/evon_ldr.cns": [
+"5536a6f42a03a8ad3848620ce2e8a9cebc0c7d66edad3e8ab1877d9c2f6601ea",
+40644
+],
+"chars/Evon/evon_novos.cns": [
+"b6fc0f5e32f0dbb10e10e221f6aaa55198e03e5094f12f283a8dd0dbbb7f7fe2",
+18272
+],
+"chars/Granger/Granger.air": [
+"eafe1e593ac6efc5f4242c84e6bc2196292f841c9ac5f4322c6a499b49a2ec92",
+248303
+],
+"chars/Granger/Granger.cmd": [
+"7f5b0c8806f40004bedf31499669b5d5a08a81ff4021a342fb70a7f15d83e180",
+23387
+],
+"chars/Granger/Granger.cns": [
+"39df5a9f3fd568d73c7790a7523dca9eaf74fe1b94dda2ccbee71d5ddedfb6e1",
+312444
+],
+"chars/Granger/Granger.def": [
+"0cd1dde8617bed9e51133a3712ff03eea88006f2b2b3718302784c20836d46cc",
+493
+],
+"chars/Granger/Granger.sff": [
+"3a103c2728e0f2d3e149522b0303f60826809022e3bf48c80773bffb2114e9fb",
+11437432
+],
+"chars/Granger/Granger.snd": [
+"9c6c2d2a9ba081cba7a47cbb6a26f6c94da025312f551538e12919432cd779ed",
+13511078
+],
+"chars/Granger/common1.cns": [
+"3e30d29e3b70de657f9a9c6e928401b8e04429e0a120d50375d6092c94d51e2d",
+46023
+],
+"chars/Lucius/1.act": [
+"315f06b3776dfe472708c40876d2cdfd0879aaf2c74cf93c4f36f28fba8ab16f",
+768
+],
+"chars/Lucius/2.act": [
+"bea7f6ff35feb70a7e333c5a11e28ffe42a1ccea1edb08ee51b129d5037d2079",
+768
+],
+"chars/Lucius/IA.cns": [
+"eaec68c384425f17cb17d9603e56853fd3277562cdebfd7374518d7a7846a9a1",
+21621
+],
+"chars/Lucius/Lucius.air": [
+"28ee6e5c3b678d292d9813375cbff5848177d46215a27281ee6cc890d298a936",
+327938
+],
+"chars/Lucius/Lucius.cmd": [
+"26c57c20650304b2fa8f18a68460238329e1726d91b9d1ab3fd345991dd67a4b",
+15567
+],
+"chars/Lucius/Lucius.cns": [
+"a0ecc827ecadf688bb836ebbd84f1610fcb98ce822047098a2bc28235f340a43",
+151813
+],
+"chars/Lucius/Lucius.def": [
+"5c250544316bf10650fa3d5d1b181c9c0ae917e6889b5fc2a356c9de283a88a2",
+419
+],
+"chars/Lucius/Lucius.sff": [
+"5a54a4ffb2f5105e1ccb2a921d99ed8db084a9ef96425a55d899a90ce0bb05e5",
+21727280
+],
+"chars/Lucius/Lucius.snd": [
+"98b271435c3b4d0fcc3b0450d8ff1842fea831c98291f7c73e6675a9c6a04f53",
+37351546
+],
+"chars/Lucius/Lucius_extra.cns": [
+"2514dcd9f7aff23a76b1e0fe76740fa57af5c18c25d3cb485557f7612c8aae1d",
+74046
+],
+"chars/Lucius/Specials.cns": [
+"0aee08bd381fa3f0fade1553e4e0dbcabd4b15c01dfa07ac13933bf8eb1b5a96",
+86134
+],
+"chars/Lucius/ULTIMATE.cns": [
+"8f2ee68d7131182573f14d21dfacc0b6906ac83fd376a2b43efe4295787944d7",
+14694
+],
+"chars/Lucius/common1.cns": [
+"a9848ca57af36364d7f377b4e860928e35af9a3709ee4a2d9eb91c22c06cf04d",
+54645
+],
+"chars/Montero/=/Montero_extra.cns": [
+"6fe73aef1cd12f3d701f0612268c018861bf7a03274972ff5f56dbfd90fc8031",
+24278
+],
+"chars/Montero/=/anim.air": [
+"23a76f62e8c3660173627f0d4d3caab7ae47f889aaac3cdc0f7dea395ac4e156",
+286808
+],
+"chars/Montero/=/cmd.cmd": [
+"624de01ae812ea3656fc1284264cb8d9fdbba0c7c56f094b0e89cb69be557028",
+614229
+],
+"chars/Montero/=/main.cns": [
+"26a6ac5f7a4315fafe5ab3445dc1ba9a66694762a41cb0bb004bbfff249670e8",
+250990
+],
+"chars/Montero/=/movelist.dat": [
+"826363bcea3814f2411e902016173918b615a17cf304a3f802aeaf44db935d8b",
+2492
+],
+"chars/Montero/=/snd.snd": [
+"58589be1f0555f7023c009940b3cc21716af2c07f10eba273ceefe1dacf44230",
+48953038
+],
+"chars/Montero/=/spr.sff": [
+"b8929e93ec60706ed453447225ceec442d0196497a17234d0a6d5806879621b3",
+47068462
+],
+"chars/Montero/Montero.def": [
+"81a23a12c729f901f023cc4dbc5d40ea658157db34dae3eca4115233affc4ce0",
+316
+],
+"chars/Pedro/1.act": [
+"7a2d8f4cab27d41c70a211a5a723eb1043205b8808bac671e6fb41bde1e1c15b",
+768
+],
+"chars/Pedro/IA.cns": [
+"9b957cbf9598fc17ca0ba85df43c328393b60639f19bfdfa1cce459227edae87",
+5001
+],
+"chars/Pedro/Pedro.air": [
+"469e77fc9119024b8b1204ed103f92e4951d10cacbf93f6402e8e56752b31091",
+367076
+],
+"chars/Pedro/Pedro.cmd": [
+"5b36cb7e660355c5289e1f65c4c77a1f061e1d10ea12751a9a1f26f9b2fb24f7",
+15620
+],
+"chars/Pedro/Pedro.def": [
+"06de7df103a165d9fa958fed98d2197c494fdc12b85e212164cfd3e8be92c11c",
+729
+],
+"chars/Pedro/Pedro.sff": [
+"edbc0e739659d6bf7ad639e8bd150d84df66f3114ce6d33a00b0269403981bef",
+128494240
+],
+"chars/Pedro/Pedro.snd": [
+"db1b6c122ec7acc4e0105813ce58a600c6f860bfc80dce9166abcfe9c348fbae",
+14754653
+],
+"chars/Pedro/Specials.cns": [
+"625245f1a3223333b7d8ad0954fb4431e365e19a0e32f06623706cea0aafff50",
+35695
+],
+"chars/Pedro/Supers.cns": [
+"caeff5e7ec095ea4b226309d7c60f5ef693904f0b12dcbe77f0eee984c937ae7",
+43482
+],
+"chars/Pedro/common1.cns": [
+"7794094d385c830fadfd2def04b41e53272ab6989ffe41c45ac69b8830c0b331",
+56495
+],
+"chars/Pedro/golpes.cns": [
+"f78bbac2e013ff308e8a61006d0369556d2262e6abc997bdbe2674ab0ea60ace",
+365004
+],
+"chars/Pedro/pedro.cns": [
+"d55c7850b79b7245d989d2f256430e6a413472d14da8cbaf6b1141c159c5e75a",
+128843
+],
+"chars/Saber/1.act": [
+"ee9398d1a1e47d19d6ebdd21ac6a1383f2f8cd3d9adb8d2b8e129509d0d26187",
+768
+],
+"chars/Saber/Especiales.cns": [
+"41bce8ebd91428a87b8fcb0dafe05be689a3bc618c4c3d77b0490e27635baeac",
+50009
+],
+"chars/Saber/IA.cns": [
+"6dd337f385ba4b61a2a9c4912d853c4885120b1a153d363207951b66265cbf6c",
+13487
+],
+"chars/Saber/Saber.air": [
+"1b2b564a4c22e1e7ec708ce55bdd6bcd06f9884d5ad8cf273bff5b9c1ad74f1d",
+169694
+],
+"chars/Saber/Saber.cmd": [
+"5d8a25a1452e12e483d2c9eea3d47faef527d14cc3f8377b1c323d112552480d",
+11760
+],
+"chars/Saber/Saber.cns": [
+"be280d34648c223a1501f5246d43d4aad4924f2d28dbe10214796f61bc65ef06",
+33054
+],
+"chars/Saber/Saber.def": [
+"08795d2cf602bac9516a2837321076c8d3f982706d6f6a99fe2ec8d06637e62a",
+710
+],
+"chars/Saber/Saber.sff": [
+"2f29192326ed03c270c5cf768fa4fc5983edd4fde21ce97cd946db8045f64f50",
+17175390
+],
+"chars/Saber/Saber.snd": [
+"405b79bfab7d3723271560a9dca0180d8c422127268eef1993c3705fdf7e8b3d",
+7364105
+],
+"chars/Saber/Saber_extra.cns": [
+"edfd4b6c2172a3c160dcf6d465d298026aac3e30d7e47bbc8fb66c9c784f3e06",
+9392
+],
+"chars/Saber/Supers.cns": [
+"a1c6ff57692a7d4b9517a9f93c36dffb585463b0a6c090654481b732dcfa4d02",
+27454
+],
+"chars/Saber/common1.cns": [
+"ebd8f4c0397daa81b6e9b575939db77d6c53889bd5fa279519299c884c1648f7",
+57812
+],
+"chars/Tristan/0-143.act": [
+"5ce2aacd2aa56e115098390eec84ad0bd499e53339d371792e02dd90f02ab145",
+768
+],
+"chars/Tristan/0-146.act": [
+"b1af47702c4327d87ed4807f9db5994d592890257d23f851c4989fdcdec9ac0f",
+768
+],
+"chars/Tristan/0-149.act": [
+"b1f2306f5377f918a493f6a54b0241b2fb6c278b844f005ca6fb30a119b7e812",
+768
+],
+"chars/Tristan/0-509.act": [
+"50b10d7ec838d3cdc080897aa5dadb31dc2c3761fb625a8e2942ec4792c1a74b",
+768
+],
+"chars/Tristan/Bankai.cns": [
+"09b1d5818b352768cc8192295538e33ee027d032f057f86aa477d3677b81f098",
+40868
+],
+"chars/Tristan/Hyper.cns": [
+"92e4f6cf2a896832bb0c70a7b3d60e343318aac61e63911ef0fa0075746f4cae",
+41258
+],
+"chars/Tristan/IA.cns": [
+"70e4d287dfff4fe710c6de497582611e6c31a994088eadb155cff3f0c820220e",
+16643
+],
+"chars/Tristan/Petalas.cns": [
+"79ee89b49c24fc99ed7cad675ad149fdc339a6277f169f5fb81dcb67f5dec6fc",
+86755
+],
+"chars/Tristan/Specials.cns": [
+"8d003c62ec34185cbd5f9a1bbe421efbf6839637e0a6313575dda5b8e93a3fe1",
+48525
+],
+"chars/Tristan/Tristan.air": [
+"3a87de0183756e7098c646ad9fcb7d6bab6cd68b1e596f5933d95391000f7306",
+121897
+],
+"chars/Tristan/Tristan.cmd": [
+"e41e3f6f09ae9e1ea9098ada8f6f4f0c665f4d06a7658a4c0050092ca2550ec9",
+12000
+],
+"chars/Tristan/Tristan.cns": [
+"e887c8a675ed50c9ea13828506a60db0f405cc46d5619b61a2c683c9325b28d2",
+36397
+],
+"chars/Tristan/Tristan.def": [
+"4a998823253eef88e552aea7105bbe430c62584759902882eaa74eb0cfdc9bbf",
+715
+],
+"chars/Tristan/Tristan.sff": [
+"d1cd53179f5540024c157ab7a4a34857794bafcafce5f7ee44ab99c654bbc8bc",
+54288048
+],
+"chars/Tristan/Tristan.snd": [
+"8b09cb953d4d7307c1183babbf78fc3a3d9ab883fc651572251638dd57156b30",
+9557958
+],
+"chars/Tristan/act1.act": [
+"194726b45302f4467a3b8f7931b836cf59836620dae9453d3c221c0aed78e8c1",
+768
+],
+"chars/Tristan/common1.cns": [
+"a18c92d03a23907c61dc498ff72774ae8809f7704a9786bbaf0b4c99c21617a7",
+46661
+],
+"chars/WONDER/Bankai.cns": [
+"9742ef29358adf3ada2ed9635977cdce4d5daae244549ce0ae6691bda0f9f667",
+47965
+],
+"chars/WONDER/Especiales.cns": [
+"495964628ac6edc8ba02e61e0b759482f3957c735ed3ac39bb5770013739a2d2",
+57378
+],
+"chars/WONDER/IA.cns": [
+"6e837eca630d7e7342bf8bf559b728d42b0579ac3180aa5f3820305f13b1b757",
+21153
+],
+"chars/WONDER/Supers.cns": [
+"c4a932a4190cc74d396da8d7bfaab087672d796b18b460c8a8b42b5819b8d7c9",
+29275
+],
+"chars/WONDER/WONDER.air": [
+"37d4477d54b70a9e08f35a8df6d4204ce4e377b44aa3d8dabafd6463c186685c",
+251444
+],
+"chars/WONDER/WONDER.cmd": [
+"0e769f8350097c86fd0d6511c2649231e91e9bd8c5180376535e36ee382b80ea",
+14886
+],
+"chars/WONDER/WONDER.cns": [
+"fc601af310c3033a80b5ccc10c1ec84e14eb704bfe46ac4a58879aa0bdbc84d2",
+70823
+],
+"chars/WONDER/WONDER.def": [
+"f4e58747cd7bbb7a2289dee4a75a6a7d58863303dd95d3ad21bbc7f56a403d91",
+458
+],
+"chars/WONDER/WONDER.sff": [
+"e64fc83f261817c8f8b54c77f1cba851c031935cec38c99fa603a790d8bbf125",
+70912756
+],
+"chars/WONDER/WONDER.snd": [
+"8f21cd8631fa0a3c58290718d3dddc30e9c343cf87a4982479a8976809f4cb74",
+23767577
+],
+"chars/WONDER/common1.cns": [
+"dd90bbb6f93241c70a41f80613445db2dc1c8a85961b8b6c80a2b6aa8e57f9fc",
+69816
+],
+"chars/WONDER/ldb.cns": [
+"a148b98febcbe9855f587e253cfeceaa523061a2cab78d931f353e7ee1438087",
+30466
+],
+"chars/Whypnir/Whypnir.air": [
+"f3d0e1611a497a2dff73a904f8b71eb6126b7c9a711f8b80ad49eea01bb5d305",
+129531
+],
+"chars/Whypnir/Whypnir.cmd": [
+"2f6b784e8363fa8e7fdb0bfd6138624a0c3d366df0c671b12a44f03dd0c637b9",
+22576
+],
+"chars/Whypnir/Whypnir.cns": [
+"2dfb2adeef688b14bf390614a946ac485fffc323fb38b1ed4987a69b7e2d29f3",
+75959
+],
+"chars/Whypnir/Whypnir.def": [
+"2f386bccdff9632bd00a55a3c505ae4fde3aad9bff28a9c25a6a8d2085cbca89",
+554
+],
+"chars/Whypnir/Whypnir.sff": [
+"90dbee21a1940c4e83116be2f191763bde159b95c9dd14fa9a3a1c971e9dd5cc",
+27375379
+],
+"chars/Whypnir/Whypnir.snd": [
+"7626af59d4b145175eae07ea89987a81662595e07ec9a4174d9c68e2b7e208ac",
+72124118
+],
+"chars/Whypnir/Whypnir00.act": [
+"296fb329b985a0515a2b8d20a5fc4449831f1487ee6d8f67689cc2bb7579abd4",
+768
+],
+"chars/Whypnir/Whypnir01.act": [
+"3f85fdc3d72b9b8f999698ceacbd33231abc5afe2836b1bf403db7322bf4ab92",
+768
+],
+"chars/Whypnir/Whypnir02.act": [
+"2fd6ba50fd1fd60d44147054ba680721705dff798e16e6a3735c5f3953e0ab63",
+768
+],
+"chars/Whypnir/Whypnir03.act": [
+"a0d0bdbe21bbca24336a160f9c3d7256cf0ccb3d1d1b60ef8673ea3eeb9d3f2c",
+768
+],
+"chars/Whypnir/Whypnir04.act": [
+"66cb449373d14b56eb1a36a846a5eb42372748779d8dc39341b03a5c9e3f3d5d",
+768
+],
+"chars/Whypnir/Whypnir05.act": [
+"e7cb58b844dc1435dada457ced80a034a9e63a79f2c5fd7c45dc4a3778f58d53",
+768
+],
+"chars/Whypnir/Whypnir06.act": [
+"812d095ee9e0cd2851cd950fc6f8f4128ff58e4a8d013b426aa1ae633c718c57",
+768
+],
+"chars/Whypnir/Whypnir_IA.cns": [
+"d465b95117b76ad82be0eb1ce30d748d9f1d3fff20e02acb459a374b30818123",
+7023
+],
+"chars/Whypnir/Whypnir_Specials.cns": [
+"24e979d1993d974ef2358b17fd83b57cf3ba35fddd2ec71386334d492eb84d19",
+127000
+],
+"chars/Whypnir/Whypnir_Supers.cns": [
+"9129771d353cd4f26a1f9e7c197ef89f180e57973b9eb2355d0f27c7893bf282",
+104130
+],
+"chars/Whypnir/Whypnir_rei.cns": [
+"8cba07168e45fb5ff3c38c2f197da5001eddd80eee0853a7144a719f75328fdf",
+27566
+],
+"chars/Whypnir/common1.cns": [
+"dbb78a90f5772141a38b346dd2e5d3032189664d2f26e0b355b9d0284b92d41a",
+55909
+],
+"chars/Whypnir/ending.def": [
+"74639c4f33f84efa60d06a2a33f01adfd69364e598fe1ce00571cdc2d1eff695",
+76105
+],
+"chars/Zoe/1.act": [
+"4e7828f38800c526f5e9c9194ddb37362f96e13716a9194afa3517fc305f8dfd",
+768
+],
+"chars/Zoe/IA.cns": [
+"d210ccd30ffed44d91477f276756503789bbc227050ccf1d90a510e01d9ec566",
+77333
+],
+"chars/Zoe/Maki.air": [
+"bc424fa1c3d7fb71faaf9ebb7ee95a7834fe256e404abd99f855c185a9654934",
+413133
+],
+"chars/Zoe/Maki.cmd": [
+"2d3585002a26a58d5a26c14b4dca2fa632a10222fc5fa2b43a9aae67db1dc2d5",
+26671
+],
+"chars/Zoe/Maki.cns": [
+"ff6bc64b65cca1a619baeeb39d5ebec976051639ab96bc65bda8ea0a26995c8b",
+338865
+],
+"chars/Zoe/Maki.sff": [
+"bacacaceea38875b60c08f4d29551eaf732e31cbc024d12dd46ae5bdacd300cf",
+48619477
+],
+"chars/Zoe/Maki.snd": [
+"3cb50cc70a7134a0b4d77f0879b6052577ca04693d9c941bbb1b167763db3da9",
+18414023
+],
+"chars/Zoe/Zoe.def": [
+"73577a7fa00ed6a1ec1ec7df91d7019b66bfe8a385c22c4f7e013b2544337e22",
+439
+],
+"chars/Zoe/awakened.cns": [
+"23b622cb5658557a4774d5692b9209b2e12bd400ca4f5bd8d49585d765488e62",
+293899
+],
+"chars/Zoe/blue.act": [
+"4a3df4036ca2ddefe5e8688f45647a56c4512558f2bbb147956f47ec972b173b",
+768
+],
+"chars/Zoe/common1.cns": [
+"3b0d1a8b803780e3cc1784b75fba734d5adcb11fc5e0168c86fa8b987e1a43d6",
+72074
+],
+"chars/Zoe/green.act": [
+"852d411e3390ceb493367fe6e6a036f47119cd6ddd73e263f7fd0dc7a922d2a6",
+768
+],
+"chars/Zoe/zoe_kamui.cns": [
+"a734569161887db35b2a47c493068d3459d74706555951fc782bf92553fd952c",
+13408
+],
+"chars/Zoe/zoe_super.cns": [
+"5b797618ebabb89e24978215485bff01d4c0781592f49cb9a8ba24d3e5169ca0",
+247652
+],
+"chars/Zonan/AI.cns": [
+"8528580284626a3db44fd9d924bca401462c52884faebcb31907d79dbc35b1f2",
+22095
+],
+"chars/Zonan/Zonan.act": [
+"f2e99a11854086b186cf6073eb1c1c0278466f86250e7cb1a800cdd5c8298155",
+768
+],
+"chars/Zonan/Zonan.air": [
+"f6244cd13a648eb462f06b5539e383ad1ce8e03115b472bcfb03db3a76efe0f1",
+181527
+],
+"chars/Zonan/Zonan.cmd": [
+"4335c5dad1dda65d512a964d09bcb0461df98d489402fe2c1ebb8f75609e4297",
+23193
+],
+"chars/Zonan/Zonan.cns": [
+"ec5a88b8cf9fd637dc540bf8e3ef6d91b883334c5f5fc3acfd8f573e72d0dae6",
+314608
+],
+"chars/Zonan/Zonan.def": [
+"428f298bb2ca19e976905ecc48deafeb0dfbe2b4d693259b22fa8d015fc43866",
+541
+],
+"chars/Zonan/Zonan.sff": [
+"96186225a41d0bd2abf4b4ad5fc68d2f101fbfc9264d11172e8563860799bd97",
+87245611
+],
+"chars/Zonan/Zonan.snd": [
+"c4a9c8993ba1e539ac0d2a7e6ef96552f12b1048dc46c363af186758fe730ace",
+44149381
+],
+"chars/Zonan/Zonan2.act": [
+"21d229fffc8243ff96bfcde784b38f240e03ca6f3a20bf09c6378a6084ab1653",
+768
+],
+"chars/Zonan/Zonan_cortejo.cns": [
+"7988cbf361c8cfd7811693d4fdeb78e662901289f1cd3d07c02bdce5c6518648",
+5393
+],
+"chars/Zonan/Zonan_extra.cns": [
+"1db16ad808f95b554cdba391668f069d9f978c29f5fc5efc06f6de109fbbc1c5",
+34034
+],
+"chars/Zonan/Zonan_rei.cns": [
+"91b335e7fa8ee5e35bf5e209a1374817c3ef6873e7f021ae426172d07022a4ee",
+13802
+],
+"chars/Zonan/common1.cns": [
+"9867ff84be76d5929ca50f206b9386497447c4ec25c1c2ce8f96bd2e07f14c02",
+67625
+],
+"chars/Zonan/ldc.cns": [
+"c8314ab133003a5610856389375e656ff03fbe8ee3c9f258c9bfbb74f499d037",
+36767
+],
+"data/action.zss": [
+"5b47c678f5824806998bc0d48cd9a0fc64adcd4dda9a5dea26c3cb4349fdc60e",
+3043
+],
+"data/brinks/GAMEOVER.ogg": [
+"f35c942b473a43ef8afed1cd52bd1cb5c0527a94e7e45301f8e510956f31af50",
+67942
+],
+"data/brinks/fight.def": [
+"a670c18c4105c28074594eb0419f0ccf3e68897d0849cb386a19b3e77165324e",
+8214
+],
+"data/brinks/fight.sff": [
+"6fc7b543fb3d66f45ac3dcfa7684c10a73c360a8665069b67d9975a71cfdacef",
+666401
+],
+"data/brinks/fight.snd": [
+"b8a63527406a81079abfb51a6c8612345fab0a5291fe02ebbc24b308fdeb9613",
+894166
+],
+"data/brinks/gameover.def": [
+"c1a15e4d89ec082ec44e09b51f802b8146a8149d4d23dbaf2f047f951d5f652d",
+292
+],
+"data/brinks/gameover.sff": [
+"5d34ff215f44a27dddce273f0465eb7304c186181aa25416479ff7c1b962a69e",
+174583
+],
+"data/brinks/intro.def": [
+"4f6c8f17bb09cd22bc51495463734526bb0f98378e4531bd5450728053a10429",
+21521
+],
+"data/brinks/intro.ogg": [
+"14fc72efba56593469fa8ab7d2cc7b613e487ee84ce6aa8254601d3968fb91b2",
+773549
+],
+"data/brinks/intro.sff": [
+"1f78f832007807a181c4181325035361dbcefd63463707733c1a571160c74c4c",
+1744910
+],
+"data/brinks/select.def": [
+"1ede40518de109f4bfc3c5def32ef83bcecc01d575f6814818317b4fdaeba6be",
+1405
+],
+"data/brinks/system.def": [
+"de430dc21fed06bc8ac09a6de9aecbad059e3d3807c1baac52ec24b92fa4cde7",
+20410
+],
+"data/brinks/system.sff": [
+"0a4e30f4d346baf6fd0789f4d4c3437a91ce8fb37c97553a379628028c22dc15",
+966805
+],
+"data/brinks/system.snd": [
+"07a6ccaebf2a37c90341ee8fbe232db2ee47a6dab206334a897fe0d61795dc3b",
+1559724
+],
+"data/common.air": [
+"087f2d4eb9c8cfd3bb2e09d174066d96904e54559c204b69c5c07988fff8684c",
+685
+],
+"data/common.cmd": [
+"8a8f7700016d2ab50cfe1eba424f197ac961f068db1a16e424f767e9beed1a96",
+2510
+],
+"data/common.const": [
+"83bcad69dfde15310ff87f102a3fadfce2a91287e840faf9eeb4fd46151cf2bc",
+10643
+],
+"data/common.snd": [
+"f2fb74fe35eef606f2fcaadeb498956deda9be3b2e888c2c8f30a38732152efa",
+474696
+],
+"data/common1.cns.zss": [
+"57c9841096b29c39d1f7489ad14a7c094c5ac21adcd31c3f5a36a619ebb98f0a",
+28346
+],
+"data/config_padrao.ini": [
+"6e1725a6a581d2f6b4a705d5129f99726d2c81dcf744b382264ab9c2026ffac3",
+20276
+],
+"data/demo.zss": [
+"eddeb37f2549fb84f06f39a4735843cc421ad9d7014606cefd434f97fc946671",
+1168
+],
+"data/dizzy.zss": [
+"1824ab3b0e93b554a07c94ea20cfab82b741a8dbeca02815c93bfc86803b81aa",
+9889
+],
+"data/fight.def": [
+"f3b8e8b21ac1b93dbe38a412683fecff429303cb51d57615064a3e3295cbd1b8",
+97280
+],
+"data/fight.sff": [
+"0e5f749f918d3c503e854371e95ce77f7823661ed9aff7f341a2b3d0616905df",
+636607
+],
+"data/fight.snd": [
+"2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+6364882
+],
+"data/fightfx.air": [
+"a6f337cc251d32e88aedfe87e7b22ca0a92a39e9463da7eda1185e204e7048fe",
+6746
+],
+"data/fightfx.sff": [
+"951ade9e89347a83ff2f8d6f3a6acc6c2026cb623a0d17708139a89b34f3367c",
+394640
+],
+"data/functions.zss": [
+"f5fc2aba699d909f6f411c798d83bef969ebf60ec54c1b7ce665d72ea183da92",
+7725
+],
+"data/glyphs.sff": [
+"849e61c5cc15a16dd0b1beda0ed9ee800b6b630e72b696e5b0733955f81e6a6f",
+154674
+],
+"data/gofx/gofx.air": [
+"d06dc70aa4a7fe490e201f918b7297c81d6696b0b1c9f7f0c261f2ecdaf3a753",
+2286
+],
+"data/gofx/gofx.def": [
+"d3b0a8dab99438cc6e45fd53f18253fbb29099945a07c384c9ff63b4570a34f2",
+831
+],
+"data/gofx/gofx.sff": [
+"3d729a755cd1cf1a00c01772d689ce3c8e3e4ae4a1a94f39afe7ad3a94e77e6e",
+173241
+],
+"data/gofx/gofx.snd": [
+"74e0313b33ec67d9cc5fb6007bb2defe17f730ad8a890c53be370835721e9207",
+226338
+],
+"data/guardbreak.zss": [
+"28ec37a79ed9e94bb185169ca2ab2eb9a1efb17809ffe11718bb9ae5771f393b",
+6026
+],
+"data/score.zss": [
+"8f058bc12161be91a5c7032bbc7de0d81f8a114e072a6750c024430ad2dc0cdc",
+4207
+],
+"data/select.def": [
+"45463cc9b2b0aa66c197c3e46a1ec6e4c9f1403e4ca2a00baac043e544bbe35e",
+16190
+],
+"data/system.base.def": [
+"93c037bca6c8ec69bcaf52941d2502a57720e04c595c9f0e394d233ce544dd6b",
+174850
+],
+"data/system.snd": [
+"d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4",
+3685727
+],
+"data/system.zss": [
+"55cdf8c8fed8848caea71a014a670b1fb682e0effd276071ed5f7fd8f7cdc614",
+3015
+],
+"data/tag.zss": [
+"d61cd4588c148a9c907f77054869d7d4b690796e0db7530f182d4a28495310bc",
+13497
+],
+"data/training.zss": [
+"8d6c2dc1cfaba1c94b6718031fae735fc2eff8103ec2d9166f41ec2ebe37391d",
+9093
+],
+"docs_ikemen.md": [
+"2f74143087be94f6fba9122b63b3b3428a3ab5ed4298f95a14213d652cc45049",
+3680
+],
+"external/gamecontrollerdb.txt": [
+"07ec5b753e685c4829987919b27905cc3c45c8e18c11b3046e275fcf38b0f3cb",
+608491
+],
+"external/icons/Ikemen.ico": [
+"b5cfb840c1df2f87c7f64465c26275580ba03d89260b2a812a56b8b87f46ff29",
+56533
+],
+"external/icons/IkemenCylia_256.png": [
+"0bf01c16594469f7028262a90dc69077a3680bb0ab817978c85bf87176ea6dbc",
+21994
+],
+"external/icons/IkemenCylia_48.png": [
+"7a7cba846c7efbc6075bea0dd13ea851433a90d60df99156b5d2c41337185d54",
+3106
+],
+"external/icons/IkemenCylia_96.png": [
+"b6532cda49121efe52692b67df31056592995451c44490e5b32771efaa0b6070",
+7418
+],
+"external/icons/Ikemen_Cylia.ico": [
+"a04ecd25f1eb0c9e5a8c56be9add54ebd9054703c33fa86a8373e0935fe62622",
+304747
+],
+"external/icons/Ikemen_Cylia_V2.ico": [
+"364f0c5006153f7ed2a6d18460a0948cc82ca3e9045cd93719067be395f44180",
+317833
+],
+"external/icons/Ikemen_V2.ico": [
+"cb6d7d5c2e2aa32ddab32f8391b78089454ce1f9c291935724c4bf4178e6b304",
+58195
+],
+"external/icons/brinks_256.png": [
+"42c1511149dedcb7431a7c53ff780feff5909ef6d4172ec3951ed0b38506d91f",
+87470
+],
+"external/icons/brinks_48.png": [
+"5ea140362eb24e4f5a977c502dba6550818143a8ec06b465cfa78d3495ce046d",
+4932
+],
+"external/icons/brinks_96.png": [
+"dcfa956478b1e5c30121a955d2e9e33af042e2c17b6973639b67831f033fcae5",
+15901
+],
+"external/icons/icon-src/Cylia/ikemen.svg": [
+"e8ec1ee4ef1670dbb5be97b22459cbd9c010885a734fd6c59441f657cb86ec8b",
+4801
+],
+"external/icons/icon-src/CyliaV2/ikemen_v2.svg": [
+"4c449a1e7b224a7d6aa9cc81e612f73d266802481fe7e0f4dd550d1e07eb22df",
+6387
+],
+"external/mods/.keep": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"external/mods/brinks_online.lua": [
+"9fd7c04e2b319e37be489dd613d19d553e4964e028c63091ffdf005018c441c4",
+962
+],
+"external/script/debug.lua": [
+"d74ac0065dd7b22f64e5d0eed0ba5e640745bb34618a12bf1dc409c85d527486",
+7568
+],
+"external/script/default.lua": [
+"a4677c6b2748f109d3a75f5a06c7b491642a3566c1103f93a2125ed75215c737",
+884
+],
+"external/script/main.lua": [
+"682a486947c25e59e5f38d4bf5bf19a662057340bd66d9fdf8e481da97ace52a",
+133544
+],
+"external/script/menu.lua": [
+"e0c53e2c2ced6cbbb0e51350a9637e1c15c593187c33eb3ed9addd0deb21fa3a",
+35554
+],
+"external/script/options.lua": [
+"ba0af6bcd3ad24f536ea21483fbe30be72a561211ebb92aeb1ea90efc29951dc",
+101093
+],
+"external/script/start.lua": [
+"3174d576017feaf71c1a5294b396686e788d3cfaeac8105fb09d9a75dde42219",
+164554
+],
+"external/shaders/HQ2x.frag": [
+"2f6e66ce95c7ba9f65ac3f1918ffe3209d780c3ef42f3b3e79f22098b25e3ecf",
+2176
+],
+"external/shaders/HQ2x.frag.spv": [
+"657aec55a90fa2c363181c2873b4833c4a27d1fe82962848c250e429723a35fb",
+6452
+],
+"external/shaders/HQ2x.vert": [
+"a84134b28392ed6ecb5210dcf9eaceaeec38f1e0e8337d410b6fd012941258f6",
+910
+],
+"external/shaders/HQ2x.vert.spv": [
+"e5b6eb95b9273f5371ec2a0834081a1c744a694daaa5d7c12e797dd58486006f",
+3508
+],
+"external/shaders/HQ4x.frag": [
+"f7a759f5a135304469429c8b2bf5d63923d8a26368f0a4e07d1a6ae544a04e52",
+2670
+],
+"external/shaders/HQ4x.frag.spv": [
+"33859fce499071dc4a774ad26a778200c7e2ee03912db3bdc1ec2d6a2029e138",
+8816
+],
+"external/shaders/HQ4x.vert": [
+"93e098e32b3efd728a9c4643c6192ab5142ccee85aab9e42da20b13d5beac70c",
+1062
+],
+"external/shaders/HQ4x.vert.spv": [
+"9a15f151b22cf3410b8ea2017631545549366b07b532d06f8854d1545865546e",
+4188
+],
+"external/shaders/Scanline.frag": [
+"1250bc1b436cfefa22fa9fb40935e0da75427cf0fb6052072f3e058f73e6425b",
+761
+],
+"external/shaders/Scanline.frag.spv": [
+"2edcb62fa6ab0d7919d1f5e09eb05c18b267054c3a4238be4ffd67c56f453033",
+1948
+],
+"external/shaders/Scanline.vert": [
+"68db24fcdf199058e30612ed61ac9198c43758c44aa050afc250695c9c9e87ee",
+423
+],
+"external/shaders/Scanline.vert.spv": [
+"95722bddbbf6e2a0f3a6e0a85a34fee7af53d404300d756f0c517e77a9fae26b",
+1296
+],
+"font/Open_Sans.def": [
+"ac9f3d26bca204e5625da05c087d455205b2a70db4eaaa2058b87ef2dc09a1d3",
+722
+],
+"font/Open_Sans/LICENSE.txt": [
+"3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+11560
+],
+"font/Open_Sans/OpenSans-Bold.ttf": [
+"f7916a37377e38527d4306303cfe89b653b49b0a6b0b05c6b7593f7ab0248da8",
+104120
+],
+"font/Open_Sans/OpenSans-BoldItalic.ttf": [
+"b08b454c8e47e7ba3cbb59c0e6a8344174363c034d581fe12cb3c6fc3942b6d3",
+92628
+],
+"font/Open_Sans/OpenSans-ExtraBold.ttf": [
+"4b2dc1f55b7b457c181d8ab3c2d34225f6eefac0b018d6e9abdd775a0eb29db6",
+102076
+],
+"font/Open_Sans/OpenSans-ExtraBoldItalic.ttf": [
+"44356028d1a5a617da6804c3f7e3bc4595b38556da9f6c6bb171f6d53eb23a48",
+92772
+],
+"font/Open_Sans/OpenSans-Italic.ttf": [
+"df8cd21a27b100aeb75454d0c4cb04bbf5d1cc54676cc35718189bf07b774000",
+92240
+],
+"font/Open_Sans/OpenSans-Light.ttf": [
+"80d5513e21af52eeac6e5893ad47c3f7d74b2464987ad669d28690d45eeafa23",
+101696
+],
+"font/Open_Sans/OpenSans-LightItalic.ttf": [
+"6554c38667bbc301ff5cbf6b724aea6815b8219b1a8086181377d4e54a6dc666",
+92488
+],
+"font/Open_Sans/OpenSans-Regular.ttf": [
+"037236ed4bf58a85f67074c165d308260fd6be01c86d7df4e79ea16eb273f8c5",
+96932
+],
+"font/Open_Sans/OpenSans-SemiBold.ttf": [
+"5e8d9e1a89083cd1b0849993fe2f3acc9aa33b7f439f7e8616872f6897f30684",
+100820
+],
+"font/Open_Sans/OpenSans-SemiBoldItalic.ttf": [
+"c740413a1c59286e42a49467844a990819ba37f78ef687d21581e941708055d5",
+92180
+],
+"font/arcade.def": [
+"c830aef3bdf9f2bde4129053d48eed2443af314b31372bda858b44f8be6f8591",
+932
+],
+"font/arcade.sff": [
+"725878e48f07f4d0f3b7d35e9c0fc33c3047ecf40a4a2a480671d9a4ec474b90",
+42084
+],
+"font/brinks.ttf": [
+"10b3d41616d805c17212ac672c987bdfe1dd029ca01e5da4b7544b1424135a38",
+26104
+],
+"font/brinks_branca.def": [
+"68d56b489f85e8a609059d530c8a87660c29cc44b2c55d6b629d6a07ce3bfc3a",
+166
+],
+"font/brinks_branca.sff": [
+"5cf335d2148ee3b8a69facffb6df97fee0a54117a78287bea99514291e5441d8",
+12252
+],
+"font/brinks_cinza.def": [
+"b9a728b4f2122d2779b89dcda025ab62325f75121e86d206d232bfd891c80ef9",
+164
+],
+"font/brinks_cinza.sff": [
+"2dc2b87a068a00e4401eaada94e25de3c5f978edb1dfbcddba79bb530b84d639",
+12252
+],
+"font/brinks_frase.def": [
+"f19e7e6a9f55ff5a8d0b932c78479897dea6675c00e5c2e2d7fdd0eef2c5e606",
+151
+],
+"font/brinks_ouro.def": [
+"3033ba360b943c0bd0ccd3872608f15a9ec745332926c1133b6623c4c85f9ee5",
+162
+],
+"font/brinks_ouro.sff": [
+"aec445e72178183960633e95c5c8e09d2b7547061e5fcae53ebdf284703685f0",
+12252
+],
+"font/brinks_ouro_g.def": [
+"222d99638d5670c3e3f64689f579ee3ef5112dee27d2341b1e92e56dad28ad7f",
+167
+],
+"font/brinks_ouro_g.sff": [
+"27a0ee75efcf56d96b3ba2852a4bc661d74bf0cbbe963fffa30d01084063f698",
+20026
+],
+"font/brinks_roxa.def": [
+"be8bcb32ddcb687f11d83715fd29e2beda7e646e976a134e3001351d4e560a58",
+162
+],
+"font/brinks_roxa.sff": [
+"374637ec1604512d875819d666f66420cc1a20039a4444de99679ec3de49c7be",
+12252
+],
+"font/brinks_roxa_g.def": [
+"0720c93359fc5871bb2773a7cb8ba89b92427b0bd818137ad453b064fd183282",
+167
+],
+"font/brinks_roxa_g.sff": [
+"b8f9700e08999f93b0488c3910dc4d5c95a6dd6b63ef39c8ab3b3f58dfa91f49",
+20026
+],
+"font/brinks_tempo.def": [
+"716b84829ddcd13a8dfc85bb3ccd7034a462e914cf305676db7fe3dfe2785e5a",
+165
+],
+"font/brinks_tempo.sff": [
+"dbb49dca9f204f823e1552f5ce792d19ee2667b7b0f6989efc74d0688c416556",
+20146
+],
+"font/debug.def": [
+"b3d092d08335c5fe1226ba0c7f8a2dd062d4d8cb3aafe4c6a35bfe59321524db",
+718
+],
+"font/default-3x5-bold.def": [
+"4dbfaa74a1241d8d2b9299d5a934c56407f771bbc63a0bcce007e86ed539ab2b",
+622
+],
+"font/default-3x5-bold.sff": [
+"38d9a9c24e4f912009a08f90126f91224593596d56d6b7e9c6a06db1843305fc",
+4836
+],
+"font/default-3x5.def": [
+"830ed71361630f15782bed6dd2e821346b9b0361d40d425f934ce3c0ff40a565",
+617
+],
+"font/default-3x5.sff": [
+"469249a9032b8535e96838ad77f93733c6fffc0204dff51dd0580408960f656d",
+4319
+],
+"font/ending-2.sff": [
+"f494abf5f254d9e9a384a2d6f0532a5348f0924f3f0482d1829c3adf6fbb2431",
+14024
+],
+"font/ending-bg.def": [
+"f63a6e621184f3d01ff1d238cec63c66283a718aced83377c76891848062e28b",
+666
+],
+"font/enter48.def": [
+"4a88422edcef9d2e0bf834e9a30f383a94503a99dc2d4c26f427659bc060e99c",
+898
+],
+"font/enter48.sff": [
+"7be81d5db12ceb09f0494ba2d3f089e1988e5fdc964069c6182569ff58f1590c",
+44010
+],
+"font/f-4x6.def": [
+"353e012b937650e1352d9fb92618ad4fee678550f26be66ee4471b2f54e2eb4c",
+813
+],
+"font/f-4x6.fnt": [
+"7a4ecf40f4548e301546a50835af06015d2a0b1a0e4901222d2f9b589c6d9402",
+3028
+],
+"font/f-4x6.sff": [
+"08b21d5e47735aec4641c3319e0fc591145fdd4540e9300543ac202f1527d325",
+5631
+],
+"font/f-6x8f.fnt": [
+"49bce8c6b14597247f5ea9fc6da5b0028f136e2e851ac5fdebe3c437cb551cfb",
+4314
+],
+"font/f-6x9.def": [
+"259a794f1c554dca9b663211163e07c74edb4aba4cf6fc820b68006468e2edc0",
+813
+],
+"font/f-6x9.fnt": [
+"48f14ca06f152c7b302ea019a7a22a3cb17a14a0db270a12e7a69948508eff9c",
+4410
+],
+"font/f-6x9.sff": [
+"351aebd4bec316920e74cca1cea6ec91e29431d519fb2e02a1d50690af3a920d",
+6619
+],
+"font/f-6x9f.fnt": [
+"ccfa2311f46f8bd03e4d5c6ba4a66fdb1c9d91bcda90559bf5f545e213b4e8bf",
+4307
+],
+"font/font2.def": [
+"7570520c1706b4005ef202d955c86437f9134a8a692c087508398906f75a8efd",
+799
+],
+"font/font2.sff": [
+"069b3a31dd6b186a4cc7d624ce3210b31774308063903d92dbec6e97cfe736a3",
+6514
+],
+"font/infofont.def": [
+"225b68060cab813de952d388d4bcb217f31316c1e9dd32d15c4b93582facf592",
+691
+],
+"font/jg.fnt": [
+"c0c7849b57912cd36734478d26f6b49c636b796580ea705a679f3cac64ae5f80",
+7029
+],
+"font/msgothic-tt36.def": [
+"2be1f3aeefc6e7a67019ab123ec485440a0ec3866eb35f43574319b7986ce3b8",
+705
+],
+"font/mssansserif-tt36.def": [
+"54d843bee0e98cb1c5f0082c639d13b41810b261764135e9eb6f0ec871f57dc6",
+692
+],
+"font/name1.fnt": [
+"ec50e35895abbc5ae0c5c0da9dc17c1118aa63edfcf97e3ee8e29a9b2f8c49d9",
+3859
+],
+"font/name14.def": [
+"275fd8e9828d4879cafe47c98e97e2218e74fe0be5850ecceae1f0577709e406",
+924
+],
+"font/name14.sff": [
+"86f45188f026619913187ef560866ea09bb7564993b5cb473e8e95b6b4aa4d51",
+20563
+],
+"font/num1.def": [
+"6e635605652cda6dffd3a186a68af1c6b36f84717111df529a26d19a7c6a29e9",
+941
+],
+"font/num1.fnt": [
+"8d0188cf91e830a3b586fa579b4694e021f1d0353c9f7dde5ef5d1755ba0cc7e",
+2477
+],
+"font/num1.sff": [
+"4b52368111705a6197d0a0fbd71e28e708bb9b24f23592cf653a05a2b7fffd4f",
+10103
+],
+"font/num48.def": [
+"1c124a1676dc6483009e6656e1942f13d2a717a7d7289d2a6f6eec32aae57ff0",
+945
+],
+"font/num48.sff": [
+"b100ba7c7e4430532175ac864207a61e4131b07777d293c269e62ca0ba419702",
+16304
+],
+"font/num72.def": [
+"2ad26c646d938a35acc8b5b3856d39279ced2638a6c0f05f11956485cf428619",
+873
+],
+"font/num72.sff": [
+"3110f8bebc9756002d8c3cb258e7955b1d91f91b29cd760d251bde9018a6e63a",
+68129
+],
+"font/options.def": [
+"d62da1e3aea9044826b9c8633277a3dd2f95080924fb7453b48575598e6f9107",
+151
+],
+"font/pixel font.ttf": [
+"306c77563fb0dd044e154ad753f1b0f456c3e0f6620f9af6cd97351c01532ec6",
+71052
+],
+"font/pixel_font.def": [
+"8fe5321dab922c9fa83fc1729b422c2bae5db4ecc6e077b08227d74ef599b6ef",
+180
+],
+"font/pixel_font1.def": [
+"4b244431b0cd078a9c07496af10c4fe7e257af93617407c8728e935cfb0ca6e7",
+180
+],
+"lib/SDL2.dll": [
+"47a3b27654832d9f7e5719c88078210a3dbfd6407b559c5a3c4eb8ab7d0ebdb6",
+2412441
+],
+"lib/avcodec-61.dll": [
+"542902a3b8ed6384a4f21603a7a5f6e98d81c5540dad04182fa2e05445c4e3bd",
+1264128
+],
+"lib/avdevice-61.dll": [
+"783d1d6a829f6fbb0136112364b3205d163aff4e812ab4b341ae036c84e1002e",
+14848
+],
+"lib/avfilter-10.dll": [
+"ec5c5909451f56a2ecc7b7a70817e43f0a9159e845715dd51456b1d8f6a95a35",
+196096
+],
+"lib/avformat-61.dll": [
+"cea46455667bff9eec92498c62285955f7665ee6af61c195899f8521f7b2f840",
+399360
+],
+"lib/avutil-59.dll": [
+"037432ba5ecde6c635bcfd81d412177b5ede85a7c8e8789c930fb0fa23ac3b64",
+1035264
+],
+"lib/libgcc_s_seh-1.dll": [
+"b37c1770c8ca092700875845b34918803ee6311573eba1c32ff4b1166e4a0e1e",
+150998
+],
+"lib/libstdc++-6.dll": [
+"887c21dbe2a211ac4d1a790e4f608b7dee27fae12352856963004e7a715d2e6c",
+2661299
+],
+"lib/libwinpthread-1.dll": [
+"2e74ef2965ec0d8f7e0543f40293b212d2f5c8680de147643ea6dd4b8b5cb749",
+63840
+],
+"lib/libxmp.dll": [
+"0134f1cdc3de2778cd11f5061a0408f05673df708a56b380cb9b1213ef7970df",
+844252
+],
+"lib/swresample-5.dll": [
+"68e010ce6000fecc4d145870b03b758e11d74c23178bcb8357c2a8d74ffe6ae7",
+122368
+],
+"lib/swscale-8.dll": [
+"a5871579d1245b07432ee614c2fdc0bd3ef8617e4824edfa13b5335b4dd91a35",
+666624
+],
+"sound/.keep": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"sound/0.VERSUS.ogg": [
+"e98aa84d1e31bb89b41f2ef27b5897ee54913c6d15d40d094870d5fa21b9c46d",
+144456
+],
+"sound/0.VICTORY.ogg": [
+"90232550477a415256ea20847d3ea536727cbeb791711a434fc36a250a416312",
+1131587
+],
+"sound/Ascension To Glory.mp3": [
+"e8fd7ac103571b7a09e048cc2f13f3c8a8255cfd70f55410f6ace6f7466e165a",
+3614741
+],
+"sound/Cosmic Garou.ogg": [
+"322879585515b4463013f997907ad73597fa13505a46b3641e6d6568a0ae86b3",
+4651232
+],
+"sound/Destiny.ogg": [
+"e720d4bd14ccd4d0223a846f106adbe42e52ff233a27e228585fcb1842868a04",
+13722517
+],
+"sound/Karakuri Defense System.mp3": [
+"09559befa80bfdf297b4af571efb1d9fe337728b57740dbce1de232fd05de921",
+3823061
+],
+"sound/Mirroworld.mp3": [
+"a43f7e06ffb4f2f6fb38e76cc94d146bf4b663c4588ac4e990c44392de7904c2",
+2402566
+],
+"sound/Seis Noites.ogg": [
+"8580496a1fa545f15da59518996bd85ae7806528d11e19be861a63f0e4cbf27d",
+5444485
+],
+"sound/Sonata ao Luar.ogg": [
+"3b6cf27564407e0834618c249327e4ce68a9617038753b42b8d8f0dcb5070450",
+2969139
+],
+"sound/THE_PIT.mp3": [
+"54efcf021dd6cc581ea79f955cfb7db6a8ec0cd1d1acec559ded7d1b4d992bf2",
+3456000
+],
+"sound/The The The Strongest Edit.mp3": [
+"f2b5eb88ccd833f9a7c8a4ae501ddc2b0d761d79a1f2057569e273dc3465cdee",
+2574074
+],
+"sound/Time Only Knows.ogg": [
+"7d16db06519d4f079fcff5f8eb07afcbabdcefe682d058cc5cc26a1c96ba4112",
+3066880
+],
+"sound/Vale do Fim.ogg": [
+"16b1f04e561328c1fec3f1e5b713b4401f76e1e4e96e7c035e2feedbdd7f1af3",
+4489733
+],
+"sound/What I Have Become.ogg": [
+"f9880fb3ae9958e6f3273e4949c9acc266b1e9382873857e46f3d64c1cd9d518",
+5438714
+],
+"sound/shrine maiden.mp3": [
+"323ba6682229bc6732585ca89c6575f96158d8736dae35c3df6daf32af0c6f42",
+1780739
+],
+"stages/Brinks_diangelo.def": [
+"23456b76bd1d3ce1f5ab7da5ae05f7710a12165bc8a81bd886b3100cb538c91d",
+652342
+],
+"stages/Brinks_diangelo.sff": [
+"28a030d2849dbc2090326e101bae9dd1364b0ba768a0fb22f0e18533ed505990",
+4676026
+],
+"stages/Brinks_gamatron.def": [
+"2a4766495de63fa8f1dd0cf1fed5420949fa28f018dc93ed6de05e1364f6fba0",
+11422
+],
+"stages/Brinks_gamatron.sff": [
+"6f0cb8c354fde7cb3fdb0fa5016be210f979543fb03f76baa6efe0993b892e7c",
+6948200
+],
+"stages/Brinks_king.def": [
+"db11e7e5cdfb223e6e2f9486ef34c631410da39fb16b03c316499be35bcf9c56",
+8782
+],
+"stages/Brinks_king.sff": [
+"026cbf2b152293fd0928fa03341f36bee7a56e70f837f8446e8020b16496157b",
+1739311
+],
+"stages/Brinks_salem.def": [
+"c08eae7fe9ec5ef54c67186c56ded0369d388e5336a23195ef52329591622b85",
+265141
+],
+"stages/Brinks_salem.sff": [
+"5ccd1c8d84d27c0ef85c86e66186aa3d4affdf4d9e2a23d0b5dfb6a0f3e30a27",
+4619917
+],
+"stages/Brinks_seradin.def": [
+"bd97d223f65af4aca765f715b8806442f25421bd30c4b252f56f22ec55392372",
+2838
+],
+"stages/Brinks_seradin.sff": [
+"c6adefa99a7daf2fc6a0440fd55ff69ea1f0166bf276a52a5880e97f73a6ee87",
+1511988
+],
+"stages/Brinks_trinity.def": [
+"41446ba223290ea663bb013f7c981674cd4d5452a921313d222adf97e2c821d4",
+6029
+],
+"stages/Brinks_trinity.sff": [
+"4a9326f9b5a25a5e8c6c04b3695b114025ae783c893759e161cd795dbff69807",
+1368980
+],
+"stages/Brinks_vale.def": [
+"f4349a3e1be90ac7dbbc767135e1f0ed876914b2ad8cb8f3ebca0252ee36a92b",
+16677
+],
+"stages/Brinks_vale.sff": [
+"1a17d7ce474ccecb66f572cfe171e18cf8f1798fe84bba0b4c3a718a8dc157f0",
+4184842
+],
+"stages/Enjou.def": [
+"f3aa12cad100230e5aaa0cabdcb4bbd10f7eadcd4701323d680a19978a7c930d",
+16058
+],
+"stages/Enjou.sff": [
+"cb468c00d168452d0fb79a70293bf2b47ffc6077b3f6197c9b7e5d7d9ed5ae22",
+19518909
+],
+"stages/THE_PIT.def": [
+"68097bad781e0501391fadcfe104133ed579ae2ddfc951392415a4ce47b0f63e",
+2146
+],
+"stages/THE_PIT.sff": [
+"e0c8a55ad66790132d99eea5d4dc6e7c4013c08d779bdb1c8956016120244bc2",
+3858933
+],
+"stages/Throne.def": [
+"79785c607431ecacae51006d3f590eb77705fb1e5827e5c64037b35cfaa92d72",
+3538
+],
+"stages/Throne.sff": [
+"00c23246a7215810ce338ec58e52c71809b82b1723744f6b2b713f14eff68d47",
+9765104
+],
+"stages/Worlds Apart.def": [
+"bcd1a1cde02af9b2763c99cf84573d36d5530cc93a316446680933909be511ec",
+13114
+],
+"stages/Worlds Apart.sff": [
+"a43d748246d97292f6f38f8aaaa42d3546bf0338745a5366558e3175e488155f",
+19833808
+],
+"stages/stage0-720.def": [
+"c1a0a09209bbddbcaea80b97df0dbadf9ffd74d889e886396cc420bfcbc80df2",
+10749
+],
+"stages/stage0-720.sff": [
+"11678402988691f3305bc227952648359dcb760856ead3cef765b6ba9076604b",
+481363
+]
+}
+}
