@@ -1,8 +1,8 @@
 {
-"versao": 8,
-"nome": "1.5",
+"versao": 9,
+"nome": "1.51",
 "data": "2026-12-28",
-"nota": "Personagem novo: D.Z, o cientista da armadura Prometheus, com a transformação Ultron e duas ults",
+"nota": "Lista de golpes de todos os personagens no menu de pausa (Golpes)",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
@@ -33,8 +33,8 @@
 238047
 ],
 "chars/AoShiro/AoShiro.def": [
-"4d1137a5494d824ba16be9185ccf8f3b6236d949769cde2d320022c8a5a9ed57",
-466
+"3f5929b996c1b2b52045b1b5e812a840ac040c878a428a3105cf73fdfe13976e",
+491
 ],
 "chars/AoShiro/AoShiro.sff": [
 "6b0fe52342b858a29f84afabd7ae2acc6cc4f346c4f0de73a15ff925c9f8f391",
@@ -47,6 +47,10 @@
 "chars/AoShiro/common1.cns": [
 "3e30d29e3b70de657f9a9c6e928401b8e04429e0a120d50375d6092c94d51e2d",
 46023
+],
+"chars/AoShiro/movelist.dat": [
+"e4ff97d444b4cfc8fad95f4ccdb0985f63aeb816f36f6eb8e604f22a5c1057c6",
+1194
 ],
 "chars/Corey/1.act": [
 "f2e99a11854086b186cf6073eb1c1c0278466f86250e7cb1a800cdd5c8298155",
@@ -65,8 +69,8 @@
 443128
 ],
 "chars/Corey/Corey.def": [
-"a97abdf47ebb8f7710cec61ba43e107ac4a11f7de53f72dd49228426b9e0a149",
-454
+"0742ee6a989ba4de971e63115fbaffc1445e430700ffd09328eeed43bafd8f73",
+479
 ],
 "chars/Corey/Corey.sff": [
 "316e5aaa94ccb93219ed76d9ee01d18031ec423959c6c35a43adc8fe17478b30",
@@ -108,6 +112,10 @@
 "cbd418dc2776f30df502429a957532e08e192783b188e20fe4a2b38f4b4781da",
 289667
 ],
+"chars/Corey/movelist.dat": [
+"06320890a386d4519365872cb494ef198a7430c2262bf1e238f1e7fd5f73b8b9",
+1179
+],
 "chars/DZ/DZ.air": [
 "29ed4ded269d39b3a49b2f8f26551f399f9e96f73ca476cca88b93db5211b1aa",
 65945
@@ -121,8 +129,8 @@
 210954
 ],
 "chars/DZ/DZ.def": [
-"eff9e410bf3c77ae89d68f12a133dffe86f7521d86000018e7bf6a7c8fac04fa",
-292
+"eae83fe0bcfef5d25261cd0b56fea42a987998b11b9f79575a83105de5d5e26e",
+317
 ],
 "chars/DZ/DZ.sff": [
 "5f6c7cb13de4077627f7b71865b66e2bdc65a7e6318a0c56fd654773ad359ffb",
@@ -135,6 +143,10 @@
 "chars/DZ/common1.cns": [
 "1b3fa7977d31884d3c7c3475a7238cdc6d463ac61f60a55daedaec757aff54d3",
 43361
+],
+"chars/DZ/movelist.dat": [
+"6f2cbc3c43d4af3bec0b30920f61274701511173634d8ebc5b982562b574f025",
+1222
 ],
 "chars/Domenico/Domenico.air": [
 "76169c786725ea2b41d9ccdcd94bf046a9e3bc3b8dd006f16f0f55220c2f72ec",
@@ -149,8 +161,8 @@
 204396
 ],
 "chars/Domenico/Domenico.def": [
-"80180485d6fe00d941f30e6f2a85cbac13b446f3969305e9de5652be6db314ce",
-410
+"02169d290788c4fdae972dbe156f6e1fa593166fcffddfa26b268d0114e5a64f",
+435
 ],
 "chars/Domenico/Domenico.sff": [
 "d3d7a8a1505e49ffbfd4b1aaf55e8ac17d483e19825cedd81741278235679ba0",
@@ -163,6 +175,10 @@
 "chars/Domenico/common1.cns": [
 "1b3fa7977d31884d3c7c3475a7238cdc6d463ac61f60a55daedaec757aff54d3",
 43361
+],
+"chars/Domenico/movelist.dat": [
+"b1405c646925548930a1fb00fedb039749c3e2d62ec6139b2c7b6a2184c73468",
+1215
 ],
 "chars/Evon/1.act": [
 "19a43c4b9f67e18aebd343b7e58313f5974ddaff4bc3b8f460e73b03300e21e3",
@@ -189,8 +205,8 @@
 56374
 ],
 "chars/Evon/Evon.def": [
-"19cbf9dab92ce5abff357c44470566ac0a209c06c360bc61c1575a65bfb81da7",
-868
+"3bc0215007e9478134207816ae8a7a3c0a400cd368c60ace3216739fd4a34663",
+893
 ],
 "chars/Evon/Evon.sff": [
 "ee0d61d102d8aedb6a45202470af801a457f38ca553f4f19a2823a2a99a59760",
@@ -232,6 +248,10 @@
 "b6fc0f5e32f0dbb10e10e221f6aaa55198e03e5094f12f283a8dd0dbbb7f7fe2",
 18272
 ],
+"chars/Evon/movelist.dat": [
+"eedb836ec1142dfcb5bedfd83a61c120188e5af2cd8df9c682f39e5119798950",
+1046
+],
 "chars/Granger/Granger.air": [
 "eafe1e593ac6efc5f4242c84e6bc2196292f841c9ac5f4322c6a499b49a2ec92",
 248303
@@ -245,8 +265,8 @@
 312444
 ],
 "chars/Granger/Granger.def": [
-"0cd1dde8617bed9e51133a3712ff03eea88006f2b2b3718302784c20836d46cc",
-493
+"4c1b6799d41b927a6ed4419dec0d6d92930d999549d343a377a69fe50a970e7b",
+518
 ],
 "chars/Granger/Granger.sff": [
 "3a103c2728e0f2d3e149522b0303f60826809022e3bf48c80773bffb2114e9fb",
@@ -259,6 +279,10 @@
 "chars/Granger/common1.cns": [
 "3e30d29e3b70de657f9a9c6e928401b8e04429e0a120d50375d6092c94d51e2d",
 46023
+],
+"chars/Granger/movelist.dat": [
+"125ab32e150ba98632df8cdf423b1186c26f7b6ac01614e92c50a00b6b086a12",
+1408
 ],
 "chars/Lucius/1.act": [
 "315f06b3776dfe472708c40876d2cdfd0879aaf2c74cf93c4f36f28fba8ab16f",
@@ -285,8 +309,8 @@
 151813
 ],
 "chars/Lucius/Lucius.def": [
-"5c250544316bf10650fa3d5d1b181c9c0ae917e6889b5fc2a356c9de283a88a2",
-419
+"d7112561c98418311df6973e76ccbc3fbc6361bc4fd38d64e09a9c35d837838a",
+443
 ],
 "chars/Lucius/Lucius.sff": [
 "5a54a4ffb2f5105e1ccb2a921d99ed8db084a9ef96425a55d899a90ce0bb05e5",
@@ -312,6 +336,10 @@
 "a9848ca57af36364d7f377b4e860928e35af9a3709ee4a2d9eb91c22c06cf04d",
 54645
 ],
+"chars/Lucius/movelist.dat": [
+"ebdf38d2f6638522d6680329b3c1e391fbc159cc59d16d5b27bfecd2eb4b40ea",
+1389
+],
 "chars/Montero/=/Montero_extra.cns": [
 "6fe73aef1cd12f3d701f0612268c018861bf7a03274972ff5f56dbfd90fc8031",
 24278
@@ -329,8 +357,8 @@
 250990
 ],
 "chars/Montero/=/movelist.dat": [
-"826363bcea3814f2411e902016173918b615a17cf304a3f802aeaf44db935d8b",
-2492
+"c07d49b7b52ae25bbe6a41de879a07720e515c0285ad20d0ba1a5708c4450b19",
+2764
 ],
 "chars/Montero/=/snd.snd": [
 "58589be1f0555f7023c009940b3cc21716af2c07f10eba273ceefe1dacf44230",
@@ -361,8 +389,8 @@
 15701
 ],
 "chars/Pedro/Pedro.def": [
-"06de7df103a165d9fa958fed98d2197c494fdc12b85e212164cfd3e8be92c11c",
-729
+"5fe2feba722a8eb595b8f8b5a607574a91009dc1d1ec5d1717cc32446265c1cc",
+754
 ],
 "chars/Pedro/Pedro.sff": [
 "dc1b49a53ff9891260bd076f1f82a11d73d19495550fc8ccdd27d2465529ba70",
@@ -387,6 +415,10 @@
 "chars/Pedro/golpes.cns": [
 "619d2d952e47a0b15014bc59aa847f9ad74d72ba44f793ef75052f4413ba5f7b",
 365010
+],
+"chars/Pedro/movelist.dat": [
+"6e143c3a45e52f2c12e3743083e4c8bfa707108fed00596282cc00cc39237b35",
+1093
 ],
 "chars/Pedro/pedro.cns": [
 "79d3214476e82d791726e57a76bb92235916d4a2551c74397c37432ddbbdc6e9",
@@ -417,8 +449,8 @@
 33054
 ],
 "chars/Saber/Saber.def": [
-"08795d2cf602bac9516a2837321076c8d3f982706d6f6a99fe2ec8d06637e62a",
-710
+"740f4ffe920d11d7af1076724eff9b2a920aef6b602fd46ed41926f214916501",
+734
 ],
 "chars/Saber/Saber.sff": [
 "2f29192326ed03c270c5cf768fa4fc5983edd4fde21ce97cd946db8045f64f50",
@@ -439,6 +471,10 @@
 "chars/Saber/common1.cns": [
 "ebd8f4c0397daa81b6e9b575939db77d6c53889bd5fa279519299c884c1648f7",
 57812
+],
+"chars/Saber/movelist.dat": [
+"6e7fa368344fc4f8abf8b27d490993e57e2ef7b869df69b7b4a54c03ff601846",
+878
 ],
 "chars/Tristan/0-143.act": [
 "5ce2aacd2aa56e115098390eec84ad0bd499e53339d371792e02dd90f02ab145",
@@ -489,8 +525,8 @@
 36397
 ],
 "chars/Tristan/Tristan.def": [
-"4a998823253eef88e552aea7105bbe430c62584759902882eaa74eb0cfdc9bbf",
-715
+"3e8a68c6676279637094aff473452e4aa66b48a37f69c9a4b6885b888ded6af4",
+740
 ],
 "chars/Tristan/Tristan.sff": [
 "d1cd53179f5540024c157ab7a4a34857794bafcafce5f7ee44ab99c654bbc8bc",
@@ -507,6 +543,10 @@
 "chars/Tristan/common1.cns": [
 "a18c92d03a23907c61dc498ff72774ae8809f7704a9786bbaf0b4c99c21617a7",
 46661
+],
+"chars/Tristan/movelist.dat": [
+"3ebad49cbb34bd028a33ea7a7fdc87a1f5d8dbfeaad30f48c05ff2cf28f4e39d",
+946
 ],
 "chars/WONDER/Bankai.cns": [
 "9742ef29358adf3ada2ed9635977cdce4d5daae244549ce0ae6691bda0f9f667",
@@ -537,8 +577,8 @@
 70877
 ],
 "chars/WONDER/WONDER.def": [
-"f4e58747cd7bbb7a2289dee4a75a6a7d58863303dd95d3ad21bbc7f56a403d91",
-458
+"601b45d20b219211c41a228ade8859a2ad28626959f6db1bda0bb7d5f401715f",
+483
 ],
 "chars/WONDER/WONDER.sff": [
 "e64fc83f261817c8f8b54c77f1cba851c031935cec38c99fa603a790d8bbf125",
@@ -556,6 +596,10 @@
 "a148b98febcbe9855f587e253cfeceaa523061a2cab78d931f353e7ee1438087",
 30466
 ],
+"chars/WONDER/movelist.dat": [
+"b578b2bfa273e3fec39141cc82a467dbb6f2a2a79561e322af151ac0fbdb206c",
+1942
+],
 "chars/Whypnir/Whypnir.air": [
 "f3d0e1611a497a2dff73a904f8b71eb6126b7c9a711f8b80ad49eea01bb5d305",
 129531
@@ -569,8 +613,8 @@
 75959
 ],
 "chars/Whypnir/Whypnir.def": [
-"2f386bccdff9632bd00a55a3c505ae4fde3aad9bff28a9c25a6a8d2085cbca89",
-554
+"5fc4062223b03892004e1abb12962592096ab1289a73046acc27065cfda58474",
+579
 ],
 "chars/Whypnir/Whypnir.sff": [
 "90dbee21a1940c4e83116be2f191763bde159b95c9dd14fa9a3a1c971e9dd5cc",
@@ -632,6 +676,10 @@
 "74639c4f33f84efa60d06a2a33f01adfd69364e598fe1ce00571cdc2d1eff695",
 76105
 ],
+"chars/Whypnir/movelist.dat": [
+"ddf434a42c8c261a7e1cd686c7c3698bd6e801d82bec608b2b56bd1bd7d0ad8d",
+1364
+],
 "chars/Zoe/1.act": [
 "4e7828f38800c526f5e9c9194ddb37362f96e13716a9194afa3517fc305f8dfd",
 768
@@ -661,8 +709,8 @@
 18414023
 ],
 "chars/Zoe/Zoe.def": [
-"73577a7fa00ed6a1ec1ec7df91d7019b66bfe8a385c22c4f7e013b2544337e22",
-439
+"456d3dcea2d2864cd3f457238f0c3699daaf093b2a605e546540661c8bc05f44",
+464
 ],
 "chars/Zoe/awakened.cns": [
 "23b622cb5658557a4774d5692b9209b2e12bd400ca4f5bd8d49585d765488e62",
@@ -679,6 +727,10 @@
 "chars/Zoe/green.act": [
 "852d411e3390ceb493367fe6e6a036f47119cd6ddd73e263f7fd0dc7a922d2a6",
 768
+],
+"chars/Zoe/movelist.dat": [
+"fa98c4783985b2dda3482173c58c5d01b49d5da694f9055d11aa6bb6ad3ff56f",
+1539
 ],
 "chars/Zoe/zoe_kamui.cns": [
 "a734569161887db35b2a47c493068d3459d74706555951fc782bf92553fd952c",
@@ -709,8 +761,8 @@
 314608
 ],
 "chars/Zonan/Zonan.def": [
-"428f298bb2ca19e976905ecc48deafeb0dfbe2b4d693259b22fa8d015fc43866",
-541
+"e82a53b7aa725387f8a14616e028329ff572da8aedb38e856e9fdf428d6c4abc",
+566
 ],
 "chars/Zonan/Zonan.sff": [
 "96186225a41d0bd2abf4b4ad5fc68d2f101fbfc9264d11172e8563860799bd97",
@@ -743,6 +795,10 @@
 "chars/Zonan/ldc.cns": [
 "c8314ab133003a5610856389375e656ff03fbe8ee3c9f258c9bfbb74f499d037",
 36767
+],
+"chars/Zonan/movelist.dat": [
+"e07eb4b08614e414210d96a35afb18de5da94c63d0be46f269fff08de8566fc7",
+1408
 ],
 "data/action.zss": [
 "5b47c678f5824806998bc0d48cd9a0fc64adcd4dda9a5dea26c3cb4349fdc60e",
@@ -789,8 +845,8 @@
 1367
 ],
 "data/brinks/system.def": [
-"0be849ff1c787e4ac5e405f15c6699e10b90bd7a9c2be66a85d4a24a20e5b1e3",
-20462
+"fc6ab731283c77fdb9d3ddb95d2e49425222269d3c02c544a128a1e4a9d20916",
+21874
 ],
 "data/brinks/system.sff": [
 "7a15916ccb6dd9842c80ef3f88baaf95637286622f5d951c725dfa9698745c9f",
