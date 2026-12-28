@@ -1,15 +1,15 @@
 {
-"versao": 2,
+"versao": 3,
 "data": "2026-12-28",
-"nota": "Acentos do Pedro, tela de continuar e launcher",
+"nota": "Tela cheia",
 "launcher": [
-"5e714588289253c43e34e47f258fdf6886ddef82a339dc56853f40ef6eb1bb17",
-25170860
+"153d4e68e5addb5ccbdc4be99a425ad9211e95042f31c717a588ab0dc0186542",
+25168413
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"86dfe186c97fbaa90f58c889e05780a0dc7b4412f9bb63eae75ef993bcfd9d34",
-7167
+"205bbadaec3d690a188de7d3bfed3e0b19c26c04f2b316e280a4fd4e21a477c2",
+7000
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -764,7 +764,7 @@
 28346
 ],
 "data/config_padrao.ini": [
-"6e1725a6a581d2f6b4a705d5129f99726d2c81dcf744b382264ab9c2026ffac3",
+"7ab488761a9b34b3e3d1a709776f305bba9956fb89fa69a51d90620634f42321",
 20276
 ],
 "data/demo.zss": [
