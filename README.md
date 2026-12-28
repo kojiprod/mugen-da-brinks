@@ -1,6 +1,6 @@
 # Mugen da Brinks
 
-Jogo de luta de fã do universo **Brinks**, com 13 personagens, 11 cenários e online grátis.
+Jogo de luta de fã do universo **Brinks**, com 14 personagens, 7 cenários e online grátis.
 
 ## Como jogar
 
@@ -25,7 +25,7 @@ Jogo de fã, gratuito, sem fins comerciais. Não pode ser vendido.
 
 - Universo, história, personagens da Brinks, montagem e golpes novos: Koji e Cabinha.
 - Motor: [Ikemen GO](https://github.com/ikemen-engine/Ikemen-GO) (licença MIT; ver `LICENSES.txt` na pasta do jogo). Ligação online: [iroh](https://github.com/n0-computer/iroh).
-- Autores das bases dos personagens: Corey (TPHD), Evon (Salah), Granger (Joey Jostar, UraharaGreenHat, Adventurer, Sianza), Lucius (Martix720), Montero (Stardust Style), Pedro (Soulfire), Saber (Charmarher), Tristan (VegettoMods), Whypnir (Team O.P., edição de Jakey), WONDER (Joey Jostar), Zoe (DrAnimation), Zonan (Planeptune). Domenico foi feito para a Brinks.
+- Autores das bases dos personagens: Ao Shiro (sprite de base de LEANBOOX; guia dos golpes de Soulfire), Corey (TPHD), Evon (Salah), Granger (Joey Jostar, UraharaGreenHat, Adventurer, Sianza), Lucius (Martix720), Montero (Stardust Style), Pedro (Soulfire), Saber (Charmarher), Tristan (VegettoMods), Whypnir (Team O.P., edição de Jakey), WONDER (Joey Jostar), Zoe (DrAnimation), Zonan (Planeptune). Domenico foi feito para a Brinks.
 - As músicas e os sons pertencem aos seus autores.
 
 Se você é autor de algo usado aqui e quer corrigir o crédito ou retirar o material, abra uma *issue*.
