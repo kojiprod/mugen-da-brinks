@@ -1,10 +1,11 @@
 {
-"versao": 4,
+"versao": 5,
+"nome": "1.34",
 "data": "2026-12-28",
-"nota": "Só cenários da Brinks: os genéricos saíram do jogo",
+"nota": "Música dos cenários mais alta",
 "launcher": [
-"153d4e68e5addb5ccbdc4be99a425ad9211e95042f31c717a588ab0dc0186542",
-25168413
+"cfc1519d0a8ea5f41d6417067dd46ab25fbe6c7e1106c0ef6276650f3baa2e54",
+25172063
 ],
 "arquivos": {
 "COMANDOS.txt": [
@@ -764,7 +765,7 @@
 28346
 ],
 "data/config_padrao.ini": [
-"0e721e22a10381af7d9d2138fcf835c228d2987092fb86370219655fef1417f8",
+"f7f8cdbfd6068cb14cbb69136c1997dddaf5721ecb3671e4d29398d15a7e800d",
 20277
 ],
 "data/demo.zss": [
