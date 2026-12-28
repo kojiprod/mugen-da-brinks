@@ -1,15 +1,15 @@
 {
-"versao": 5,
-"nome": "1.34",
+"versao": 6,
+"nome": "1.35",
 "data": "2026-12-28",
-"nota": "Música dos cenários mais alta",
+"nota": "Pedro de cabelo vermelho com pontas pretas; golpe do I que acerta de longe gasta 40% da barra (Granger, Corey, Wonder e Pedro); som do menu ajustado",
 "launcher": [
-"cfc1519d0a8ea5f41d6417067dd46ab25fbe6c7e1106c0ef6276650f3baa2e54",
-25172063
+"54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
+25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"205bbadaec3d690a188de7d3bfed3e0b19c26c04f2b316e280a4fd4e21a477c2",
+"ae290eb73f5c61a307211b4c3320b41ec07223bd29927e519ede1b9f50589d3d",
 7000
 ],
 "Ikemen_GO.exe": [
@@ -29,8 +29,8 @@
 768
 ],
 "chars/Corey/AI.cns": [
-"86649902c96770ec2d75b80865ed913eb2ef3feaa19d1d1b86b61f84ca39669a",
-22682
+"e3bd78a5f1cced51bf195da4417f5e834359bdbddbaa2bf02d8a4bbc10a36b05",
+22709
 ],
 "chars/Corey/Corey.air": [
 "0661841a2417ed3cb0797985c3e836b8c0bba385de4e9e16afc865b8069609a8",
@@ -61,8 +61,8 @@
 23534
 ],
 "chars/Corey/Vernon.cmd": [
-"c91d0de44ab48b86559ff696a796ac2dea06410eb26709bad200f88c31491366",
-23317
+"b339bf3d4176ccf2923567589c7f4781c3a1481c4d58f375b7045cd689275ea0",
+23344
 ],
 "chars/Corey/Vernon.cns": [
 "2c90a04717aa5d3d8717b7215ec5eeaf345136af32b95c4e204bc99bde3a1148",
@@ -77,8 +77,8 @@
 65607
 ],
 "chars/Corey/corey.cns": [
-"a32fea109e3adbee2fabc5c1d3343f03ddd0eedf85d07c06e0414da4c73a02c1",
-289665
+"cbd418dc2776f30df502429a957532e08e192783b188e20fe4a2b38f4b4781da",
+289667
 ],
 "chars/Domenico/Domenico.air": [
 "76169c786725ea2b41d9ccdcd94bf046a9e3bc3b8dd006f16f0f55220c2f72ec",
@@ -181,11 +181,11 @@
 248303
 ],
 "chars/Granger/Granger.cmd": [
-"7f5b0c8806f40004bedf31499669b5d5a08a81ff4021a342fb70a7f15d83e180",
+"a42c386b0c53b195b84d99f799b2cd679442a1a89a24ece1415c86c00815b06c",
 23387
 ],
 "chars/Granger/Granger.cns": [
-"39df5a9f3fd568d73c7790a7523dca9eaf74fe1b94dda2ccbee71d5ddedfb6e1",
+"da802beae0f5a71c8ac0ee792be8b76683224faf820fca66ed981ac140d7d622",
 312444
 ],
 "chars/Granger/Granger.def": [
@@ -289,7 +289,7 @@
 316
 ],
 "chars/Pedro/1.act": [
-"7a2d8f4cab27d41c70a211a5a723eb1043205b8808bac671e6fb41bde1e1c15b",
+"cdd86e8550ec4b18dffec824bda72eb1b620cf6533ea1e6daca165dc62c69fed",
 768
 ],
 "chars/Pedro/IA.cns": [
@@ -301,16 +301,16 @@
 367076
 ],
 "chars/Pedro/Pedro.cmd": [
-"5b36cb7e660355c5289e1f65c4c77a1f061e1d10ea12751a9a1f26f9b2fb24f7",
-15620
+"21f788a510727ee7400b9c0d01dd91fbc87738d362c79455f4970f942eb10080",
+15701
 ],
 "chars/Pedro/Pedro.def": [
 "06de7df103a165d9fa958fed98d2197c494fdc12b85e212164cfd3e8be92c11c",
 729
 ],
 "chars/Pedro/Pedro.sff": [
-"edbc0e739659d6bf7ad639e8bd150d84df66f3114ce6d33a00b0269403981bef",
-128494240
+"dc1b49a53ff9891260bd076f1f82a11d73d19495550fc8ccdd27d2465529ba70",
+128493940
 ],
 "chars/Pedro/Pedro.snd": [
 "db1b6c122ec7acc4e0105813ce58a600c6f860bfc80dce9166abcfe9c348fbae",
@@ -329,12 +329,12 @@
 56495
 ],
 "chars/Pedro/golpes.cns": [
-"f78bbac2e013ff308e8a61006d0369556d2262e6abc997bdbe2674ab0ea60ace",
-365004
+"619d2d952e47a0b15014bc59aa847f9ad74d72ba44f793ef75052f4413ba5f7b",
+365010
 ],
 "chars/Pedro/pedro.cns": [
-"f7ce46e2a5dbc3d047b38a8c14cb4c8278f5b2f159274a3ef68ee7c205d65fa8",
-128846
+"79d3214476e82d791726e57a76bb92235916d4a2551c74397c37432ddbbdc6e9",
+129062
 ],
 "chars/Saber/1.act": [
 "ee9398d1a1e47d19d6ebdd21ac6a1383f2f8cd3d9adb8d2b8e129509d0d26187",
@@ -461,8 +461,8 @@
 57378
 ],
 "chars/WONDER/IA.cns": [
-"6e837eca630d7e7342bf8bf559b728d42b0579ac3180aa5f3820305f13b1b757",
-21153
+"6c0a0bc248dc7c19b6e21a87cd0a40d9105f2cd42d03725ebd2809cf6d009619",
+21204
 ],
 "chars/WONDER/Supers.cns": [
 "c4a932a4190cc74d396da8d7bfaab087672d796b18b460c8a8b42b5819b8d7c9",
@@ -473,12 +473,12 @@
 251444
 ],
 "chars/WONDER/WONDER.cmd": [
-"0e769f8350097c86fd0d6511c2649231e91e9bd8c5180376535e36ee382b80ea",
-14886
+"be5dd0515d400b2999e0a0a2edc5233453610899bff6738522a8844d11bf0e6a",
+14917
 ],
 "chars/WONDER/WONDER.cns": [
-"fc601af310c3033a80b5ccc10c1ec84e14eb704bfe46ac4a58879aa0bdbc84d2",
-70823
+"bd8245754b0e4f57dae8294113cc00dd678f353eaba315b13945969a9a49f1be",
+70877
 ],
 "chars/WONDER/WONDER.def": [
 "f4e58747cd7bbb7a2289dee4a75a6a7d58863303dd95d3ad21bbc7f56a403d91",
@@ -713,8 +713,8 @@
 292
 ],
 "data/brinks/gameover.sff": [
-"5d34ff215f44a27dddce273f0465eb7304c186181aa25416479ff7c1b962a69e",
-174583
+"5606819a45410c0db959e80ede77a025f1477e5decf8fd8e0571be847f20d382",
+175118
 ],
 "data/brinks/intro.def": [
 "4f6c8f17bb09cd22bc51495463734526bb0f98378e4531bd5450728053a10429",
@@ -733,12 +733,12 @@
 1270
 ],
 "data/brinks/system.def": [
-"5d5d05c73773bf90d966f330be3cc9fce613c0a0023c59666432840f5d482e0c",
+"c2e7b8c552df27123a2c2a9c002dfe0f164dcfddf56a8e29d52b0411a006b1bb",
 20462
 ],
 "data/brinks/system.sff": [
-"0a4e30f4d346baf6fd0789f4d4c3437a91ce8fb37c97553a379628028c22dc15",
-966805
+"7a15916ccb6dd9842c80ef3f88baaf95637286622f5d951c725dfa9698745c9f",
+961479
 ],
 "data/brinks/system.snd": [
 "07a6ccaebf2a37c90341ee8fbe232db2ee47a6dab206334a897fe0d61795dc3b",
@@ -1325,8 +1325,8 @@
 4651232
 ],
 "sound/Destiny.ogg": [
-"e720d4bd14ccd4d0223a846f106adbe42e52ff233a27e228585fcb1842868a04",
-13722517
+"fc627d7eb2bc455bb010bbaae33479f7bb93a10a81ee1bda5430e7c836354363",
+13806311
 ],
 "sound/Mirroworld.mp3": [
 "a43f7e06ffb4f2f6fb38e76cc94d146bf4b663c4588ac4e990c44392de7904c2",
