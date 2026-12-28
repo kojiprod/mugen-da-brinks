@@ -1,7 +1,7 @@
 {
-"versao": 3,
+"versao": 4,
 "data": "2026-12-28",
-"nota": "Tela cheia",
+"nota": "Só cenários da Brinks: os genéricos saíram do jogo",
 "launcher": [
 "153d4e68e5addb5ccbdc4be99a425ad9211e95042f31c717a588ab0dc0186542",
 25168413
@@ -728,8 +728,8 @@
 1744910
 ],
 "data/brinks/select.def": [
-"1ede40518de109f4bfc3c5def32ef83bcecc01d575f6814818317b4fdaeba6be",
-1405
+"faa8c553db330ce75a6dc0313476be7982e0e7461183c6b037db1052016298f8",
+1270
 ],
 "data/brinks/system.def": [
 "5d5d05c73773bf90d966f330be3cc9fce613c0a0023c59666432840f5d482e0c",
@@ -764,8 +764,8 @@
 28346
 ],
 "data/config_padrao.ini": [
-"7ab488761a9b34b3e3d1a709776f305bba9956fb89fa69a51d90620634f42321",
-20276
+"0e721e22a10381af7d9d2138fcf835c228d2987092fb86370219655fef1417f8",
+20277
 ],
 "data/demo.zss": [
 "eddeb37f2549fb84f06f39a4735843cc421ad9d7014606cefd434f97fc946671",
@@ -1327,10 +1327,6 @@
 "e720d4bd14ccd4d0223a846f106adbe42e52ff233a27e228585fcb1842868a04",
 13722517
 ],
-"sound/Karakuri Defense System.mp3": [
-"09559befa80bfdf297b4af571efb1d9fe337728b57740dbce1de232fd05de921",
-3823061
-],
 "sound/Mirroworld.mp3": [
 "a43f7e06ffb4f2f6fb38e76cc94d146bf4b663c4588ac4e990c44392de7904c2",
 2402566
@@ -1343,14 +1339,6 @@
 "3b6cf27564407e0834618c249327e4ce68a9617038753b42b8d8f0dcb5070450",
 2969139
 ],
-"sound/THE_PIT.mp3": [
-"54efcf021dd6cc581ea79f955cfb7db6a8ec0cd1d1acec559ded7d1b4d992bf2",
-3456000
-],
-"sound/The The The Strongest Edit.mp3": [
-"f2b5eb88ccd833f9a7c8a4ae501ddc2b0d761d79a1f2057569e273dc3465cdee",
-2574074
-],
 "sound/Time Only Knows.ogg": [
 "7d16db06519d4f079fcff5f8eb07afcbabdcefe682d058cc5cc26a1c96ba4112",
 3066880
@@ -1362,10 +1350,6 @@
 "sound/What I Have Become.ogg": [
 "f9880fb3ae9958e6f3273e4949c9acc266b1e9382873857e46f3d64c1cd9d518",
 5438714
-],
-"sound/shrine maiden.mp3": [
-"323ba6682229bc6732585ca89c6575f96158d8736dae35c3df6daf32af0c6f42",
-1780739
 ],
 "stages/Brinks_diangelo.def": [
 "23456b76bd1d3ce1f5ab7da5ae05f7710a12165bc8a81bd886b3100cb538c91d",
@@ -1422,46 +1406,6 @@
 "stages/Brinks_vale.sff": [
 "1a17d7ce474ccecb66f572cfe171e18cf8f1798fe84bba0b4c3a718a8dc157f0",
 4184842
-],
-"stages/Enjou.def": [
-"f3aa12cad100230e5aaa0cabdcb4bbd10f7eadcd4701323d680a19978a7c930d",
-16058
-],
-"stages/Enjou.sff": [
-"cb468c00d168452d0fb79a70293bf2b47ffc6077b3f6197c9b7e5d7d9ed5ae22",
-19518909
-],
-"stages/THE_PIT.def": [
-"68097bad781e0501391fadcfe104133ed579ae2ddfc951392415a4ce47b0f63e",
-2146
-],
-"stages/THE_PIT.sff": [
-"e0c8a55ad66790132d99eea5d4dc6e7c4013c08d779bdb1c8956016120244bc2",
-3858933
-],
-"stages/Throne.def": [
-"79785c607431ecacae51006d3f590eb77705fb1e5827e5c64037b35cfaa92d72",
-3538
-],
-"stages/Throne.sff": [
-"00c23246a7215810ce338ec58e52c71809b82b1723744f6b2b713f14eff68d47",
-9765104
-],
-"stages/Worlds Apart.def": [
-"bcd1a1cde02af9b2763c99cf84573d36d5530cc93a316446680933909be511ec",
-13114
-],
-"stages/Worlds Apart.sff": [
-"a43d748246d97292f6f38f8aaaa42d3546bf0338745a5366558e3175e488155f",
-19833808
-],
-"stages/stage0-720.def": [
-"c1a0a09209bbddbcaea80b97df0dbadf9ffd74d889e886396cc420bfcbc80df2",
-10749
-],
-"stages/stage0-720.sff": [
-"11678402988691f3305bc227952648359dcb760856ead3cef765b6ba9076604b",
-481363
 ]
 }
 }
