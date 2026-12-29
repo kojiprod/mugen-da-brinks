@@ -1,8 +1,8 @@
 {
-"versao": 12,
-"nome": "1.54",
+"versao": 13,
+"nome": "1.55",
 "data": "2026-12-29",
-"nota": "Domenico: bola de dinheiro no I, Aposta como contra-ataque (baixo, trás + P) e Arrasta-cara no baixo, trás + I",
+"nota": "Kamui da Aceleração: Zonan e Lucius agora atacam mais rápido, e o Tristan ataca menos rápido do que antes",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
@@ -297,16 +297,16 @@
 21621
 ],
 "chars/Lucius/Lucius.air": [
-"761d83e72a0247f777c877d342c6451528fc2ea8f4711e5b4360470d9b146cd2",
-328041
+"abf00341ac9b16fad934a4b9732770fb3c1a9b9ef24f3411573a5c9edbb50bf5",
+404810
 ],
 "chars/Lucius/Lucius.cmd": [
 "a7166b8b66588111bb6ae15059cd1cac58358dbae3cb108f5038a1fd02dd5819",
 16194
 ],
 "chars/Lucius/Lucius.cns": [
-"a0ecc827ecadf688bb836ebbd84f1610fcb98ce822047098a2bc28235f340a43",
-151813
+"257061f355d2b83a41a745cb4a28c97a106612bbb2eab37f5819ab3e36903d40",
+153450
 ],
 "chars/Lucius/Lucius.def": [
 "d7112561c98418311df6973e76ccbc3fbc6361bc4fd38d64e09a9c35d837838a",
@@ -505,24 +505,24 @@
 16774
 ],
 "chars/Tristan/Petalas.cns": [
-"60258bc17959b1b306bf79d841f98b99043898974d1869d535c3385178dbb095",
-87060
+"627a4bd05e646f54532b479d3bf749f9c7730b4cbc1aca8aa3d20954506e1fa8",
+87077
 ],
 "chars/Tristan/Specials.cns": [
 "c2cb6b4738089cb1f8f9d66d02ad6e44926272fd86228af1efd81272f0b1ac74",
 49037
 ],
 "chars/Tristan/Tristan.air": [
-"206cec7873346fcbe4498c019d035b0649db4aec56447da3548cb6771f1cee7b",
-121990
+"4e9fe467a279c1c09cd3611624c1ece97439329cc04d66b6e655b93b9e8dd8fe",
+121971
 ],
 "chars/Tristan/Tristan.cmd": [
 "560014c10e9cc02d04116fa04b2964adf0ae96bad6934c0d38d5230f99517054",
 12330
 ],
 "chars/Tristan/Tristan.cns": [
-"d4dfa92f94ea1bf7ee5601d4e1355db5712d6759ca2c4e7183cd575ab1ac34ec",
-39230
+"83099f45d326503ed58ad6c4d4cf7c99a99d1b15c4f7c3b0d6998b59c3cf7ca2",
+39254
 ],
 "chars/Tristan/Tristan.def": [
 "3e8a68c6676279637094aff473452e4aa66b48a37f69c9a4b6885b888ded6af4",
@@ -749,16 +749,16 @@
 768
 ],
 "chars/Zonan/Zonan.air": [
-"f6244cd13a648eb462f06b5539e383ad1ce8e03115b472bcfb03db3a76efe0f1",
-181527
+"0b372d443f87cde8177586338f84c4539a7d82fc2b2dc1446d8f59b5a64c5494",
+196559
 ],
 "chars/Zonan/Zonan.cmd": [
 "0f8e98de885afa09a7694572eed04dc7058bdc8129e47d90d92081918e477465",
 23981
 ],
 "chars/Zonan/Zonan.cns": [
-"f09ec5f6713610cacd59c8f61f9dbe1bdb66b0c74ea32250485a1586c56d9a58",
-314629
+"7764fd9e19779e72ed716b034bac5834091433670f13edf26870170d8a41c98f",
+315838
 ],
 "chars/Zonan/Zonan.def": [
 "e82a53b7aa725387f8a14616e028329ff572da8aedb38e856e9fdf428d6c4abc",
@@ -793,8 +793,8 @@
 69198
 ],
 "chars/Zonan/ldc.cns": [
-"3cff43ac3ef291d235f8d61ba88e5bc08dbdfde9015816f50e91031b095e417a",
-37042
+"dd156e37e4fbeb8e7570330a7f04152c86aa8ac3d6d4a3ebc8ed3a488f9506c3",
+37135
 ],
 "chars/Zonan/movelist.dat": [
 "93e0b5ee3856284369a51582bf6a068a2bc2243e1d983958e0c4305c79158815",
