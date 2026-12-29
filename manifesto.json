@@ -1,16 +1,16 @@
 {
-"versao": 11,
-"nome": "1.53",
+"versao": 12,
+"nome": "1.54",
 "data": "2026-12-29",
-"nota": "Equilíbrio geral: ults do Pedro, Corey e Wonder dão para defender, recarga do Pedro não empurra, Corey sem combo infinito, Zonan e Zoe mais fortes, dash do Wonder e do Evon sem teleporte, teleporte só com o Kamui da Aceleração",
+"nota": "Domenico: bola de dinheiro no I, Aposta como contra-ataque (baixo, trás + P) e Arrasta-cara no baixo, trás + I",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"9ec9da4e4f90cacbb0ca106570f5781410d77e2ebe65377277c3fe244f0b3310",
-8752
+"d27b43ad8cfde33f601ddf55d99acc073dd5b7f4b191bd2b0857d61e89caf71a",
+8814
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -149,36 +149,36 @@
 1316
 ],
 "chars/Domenico/Domenico.air": [
-"76169c786725ea2b41d9ccdcd94bf046a9e3bc3b8dd006f16f0f55220c2f72ec",
-196135
+"f43fb73794c50aa15932f723114d1aef81deb9547b7e237e93145f96fd17cbad",
+200098
 ],
 "chars/Domenico/Domenico.cmd": [
-"e67a5faa530873e45661fdd9b28f09e5e326fbe1918371bd292f3d50e4dc1448",
-22993
+"11825cb395b2f45081004e661638108a722b7506132aaed3ac6a3c1e13a8565c",
+22738
 ],
 "chars/Domenico/Domenico.cns": [
-"4484f88a576f128970f31fff6ba13734df8dfb99f67a92f8a9e3bf13517f6697",
-215336
+"59b7abd3230b074c48184209571372583eeac1c9238cd36eaea838ae1c4ecea8",
+219360
 ],
 "chars/Domenico/Domenico.def": [
 "02169d290788c4fdae972dbe156f6e1fa593166fcffddfa26b268d0114e5a64f",
 435
 ],
 "chars/Domenico/Domenico.sff": [
-"d3d7a8a1505e49ffbfd4b1aaf55e8ac17d483e19825cedd81741278235679ba0",
-5726294
+"eef9ebf873a0f612bd2765b79b3fea1eb7467cb46f73375358f29106c53ad36a",
+5837381
 ],
 "chars/Domenico/Domenico.snd": [
-"534e5a3a651c0b5c11e9ce6c8cf83c4cb301c32ed39aa13521ef6a8d839c6195",
-3668034
+"2b0f9059199407bc658641787a34499768c6306626363b34fb2a96e9e6c6e3f8",
+3824326
 ],
 "chars/Domenico/common1.cns": [
 "1b3fa7977d31884d3c7c3475a7238cdc6d463ac61f60a55daedaec757aff54d3",
 43361
 ],
 "chars/Domenico/movelist.dat": [
-"649d3a42394f1bfce8e0d94e0bcff07732a0f517ae55d1d2164fbffeff5e4f72",
-1280
+"13e4a7405ee4feb4168edfac858168c05f7f12f68c9021608e223c6ca6e3959c",
+1289
 ],
 "chars/Evon/1.act": [
 "19a43c4b9f67e18aebd343b7e58313f5974ddaff4bc3b8f460e73b03300e21e3",
