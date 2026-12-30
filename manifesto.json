@@ -1,16 +1,16 @@
 {
-"versao": 14,
-"nome": "1.56",
+"versao": 15,
+"nome": "1.6",
 "data": "2026-12-30",
-"nota": "Lucius: bola de luz e U mais fortes. Ults equilibradas: nenhuma passa de 38% da vida e as fracas subiram. Granger: U agora gasta 3 barras.",
+"nota": "Heinder Nemesis chegou! Corey não fica mais torto depois do supremo do Pedro.",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"e1c61565d2f262801d59cead6f7bd15ffe5fd7a137d8678a7b7323ac309f5dbd",
-8812
+"3f460557a6eb6e6450eb487365d18e913768055eae4e8c5365e2b1a8e8347835",
+9484
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -61,8 +61,8 @@
 768
 ],
 "chars/Corey/AI.cns": [
-"e9bb96b1d65841a67f1b7b5dd11e4a542c4a96a3f570702641e8f446c7333a97",
-22723
+"8e233f1cf0b1abb847eb7b2abaf736232756c580a720d8748e21785a05101624",
+22923
 ],
 "chars/Corey/Corey.air": [
 "0661841a2417ed3cb0797985c3e836b8c0bba385de4e9e16afc865b8069609a8",
@@ -284,6 +284,38 @@
 "5cd1132265cc5b5d546ab7865fb7ed6f0885022399c531108811ea8f036906fb",
 1402
 ],
+"chars/Heinder/Heinder.air": [
+"e46b331d83407042a3d3ef93de3ce4845355b6b7127af45efba206b5d31a23f1",
+143916
+],
+"chars/Heinder/Heinder.cmd": [
+"ec0bfc8a732366f908e2371a87560ba8f3f649ca4e7e106f81f4687621a0ded3",
+24560
+],
+"chars/Heinder/Heinder.cns": [
+"cd65dedca4fc80197e7ce6e5e436aabdbc71a05410623020121197e3528a4e44",
+279122
+],
+"chars/Heinder/Heinder.def": [
+"c0d52b069138bce686c7abdc3f5eaae043ce11fa9bf6f45a36b6b3bcf0b6ac80",
+449
+],
+"chars/Heinder/Heinder.sff": [
+"592b9720498d118e706292ed308242bcb60b2eae1d50d648cbbe26c85fdb65af",
+12649218
+],
+"chars/Heinder/Heinder.snd": [
+"51c1e989ab03e51f9176689463f80867143165103246d64ad1aba61184aae3fa",
+13796166
+],
+"chars/Heinder/common1.cns": [
+"3e30d29e3b70de657f9a9c6e928401b8e04429e0a120d50375d6092c94d51e2d",
+46023
+],
+"chars/Heinder/movelist.dat": [
+"edf0622f4ad1f111f1c0b051a66c585422e9566ab95ace0d4526d5cbe5debf02",
+1684
+],
 "chars/Lucius/1.act": [
 "315f06b3776dfe472708c40876d2cdfd0879aaf2c74cf93c4f36f28fba8ab16f",
 768
@@ -413,8 +445,8 @@
 56495
 ],
 "chars/Pedro/golpes.cns": [
-"ee46d9d24d270889fde85f7b37a46a0b11436c6c71b91a035e22d6a267787af5",
-365211
+"4393f70eebc6be956a77fab423c42b86f82989dccd95d11eac400506b304ed87",
+365280
 ],
 "chars/Pedro/movelist.dat": [
 "462cfea58f47717de8778522bb801129bd342a6cdd97a2cb108267f1fe8026e9",
@@ -841,12 +873,12 @@
 1744910
 ],
 "data/brinks/select.def": [
-"cc8e96187fa4de7bd50e50426d421bf07aef28542caa68f7c5a522a1d20d8b1b",
-1367
+"cccb4b9bde9dc2c933afa975c77387b9c8598c1c793e3e5b8ce26e196124b4d2",
+1417
 ],
 "data/brinks/system.def": [
-"fc6ab731283c77fdb9d3ddb95d2e49425222269d3c02c544a128a1e4a9d20916",
-21874
+"ea8e54dc4f1c292a70075bfa902da7965853fb1095d1466e659b71f3a432498f",
+21873
 ],
 "data/brinks/system.sff": [
 "7a15916ccb6dd9842c80ef3f88baaf95637286622f5d951c725dfa9698745c9f",
