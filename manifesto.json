@@ -1,16 +1,16 @@
 {
-"versao": 13,
-"nome": "1.55",
-"data": "2026-12-29",
-"nota": "Kamui da Aceleração: Zonan e Lucius agora atacam mais rápido, e o Tristan ataca menos rápido do que antes",
+"versao": 14,
+"nome": "1.56",
+"data": "2026-12-30",
+"nota": "Lucius: bola de luz e U mais fortes. Ults equilibradas: nenhuma passa de 38% da vida e as fracas subiram. Granger: U agora gasta 3 barras.",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
 ],
 "arquivos": {
 "COMANDOS.txt": [
-"d27b43ad8cfde33f601ddf55d99acc073dd5b7f4b191bd2b0857d61e89caf71a",
-8814
+"e1c61565d2f262801d59cead6f7bd15ffe5fd7a137d8678a7b7323ac309f5dbd",
+8812
 ],
 "Ikemen_GO.exe": [
 "c869a7fb0112257a6a581fa2d66ca76a9860b5b6ec500be38f8e480f6bf79cf7",
@@ -29,8 +29,8 @@
 20650
 ],
 "chars/AoShiro/AoShiro.cns": [
-"2f74a27e7da7140110328d4980dcae66c243a082de631a20018e1229a77349d8",
-238864
+"ed962d0e87674a6676d8cb18bd6632258edad3e606c796f7edd3c5a771721458",
+238881
 ],
 "chars/AoShiro/AoShiro.def": [
 "3f5929b996c1b2b52045b1b5e812a840ac040c878a428a3105cf73fdfe13976e",
@@ -109,8 +109,8 @@
 65607
 ],
 "chars/Corey/corey.cns": [
-"5684647fafe9095340076daaa88fcd2b7f639b6de780976fce04cb7d1506a43f",
-289751
+"43ec2aa7e33776263de8c128467ab5a4b887d4bd9cab6c789c0dc84d6d45ce61",
+289773
 ],
 "chars/Corey/movelist.dat": [
 "705791e5a08ef0fea1691c856e75d34e307e4f101357da3c0db9310ede0363da",
@@ -157,8 +157,8 @@
 22738
 ],
 "chars/Domenico/Domenico.cns": [
-"59b7abd3230b074c48184209571372583eeac1c9238cd36eaea838ae1c4ecea8",
-219360
+"143b5ed2729ad106a228334c9854cbb1a65094e7051bacabe4b72663628b5163",
+219377
 ],
 "chars/Domenico/Domenico.def": [
 "02169d290788c4fdae972dbe156f6e1fa593166fcffddfa26b268d0114e5a64f",
@@ -241,8 +241,8 @@
 6784
 ],
 "chars/Evon/evon_ldr.cns": [
-"5536a6f42a03a8ad3848620ce2e8a9cebc0c7d66edad3e8ab1877d9c2f6601ea",
-40644
+"b7422d2a80146a38dde0d5a8325f3142221d0604289f279f7c76e43aec5ea86a",
+40661
 ],
 "chars/Evon/evon_novos.cns": [
 "b6fc0f5e32f0dbb10e10e221f6aaa55198e03e5094f12f283a8dd0dbbb7f7fe2",
@@ -257,12 +257,12 @@
 248303
 ],
 "chars/Granger/Granger.cmd": [
-"7ebe517afd788116ee99b80e370400887cc180e42954bae1d0aedfe78aae0883",
-23414
+"ee05ad3b3e46096440c8103628f468bff759c853f293045a9410c5127e846cfd",
+23392
 ],
 "chars/Granger/Granger.cns": [
-"d8aa1c759f92d8ca67afcd5f2bf7632eb2a0e81a93a1917634d385eb4632c1a2",
-313242
+"d7b39ab1502abc7bf438c3e0791f8df2c15fb03f11ba8f2cb1168ef0aec24e7c",
+313259
 ],
 "chars/Granger/Granger.def": [
 "4c1b6799d41b927a6ed4419dec0d6d92930d999549d343a377a69fe50a970e7b",
@@ -281,8 +281,8 @@
 46023
 ],
 "chars/Granger/movelist.dat": [
-"99dc01553c808b45c1a51e182fc0c9e67eb299aef7a1fbdbb0a8fd3a05fa7bdf",
-1404
+"5cd1132265cc5b5d546ab7865fb7ed6f0885022399c531108811ea8f036906fb",
+1402
 ],
 "chars/Lucius/1.act": [
 "315f06b3776dfe472708c40876d2cdfd0879aaf2c74cf93c4f36f28fba8ab16f",
@@ -321,16 +321,16 @@
 37650570
 ],
 "chars/Lucius/Lucius_extra.cns": [
-"1dbc03e9fbeb89328c5f44ad84221ed3a14c9bc7662a56c5fe7750831c176f2d",
-74313
+"9b01fb68a8ccf517082f176fadffa7da8a78c25895055a0ff8f624573fcac9a4",
+74333
 ],
 "chars/Lucius/Specials.cns": [
-"0aee08bd381fa3f0fade1553e4e0dbcabd4b15c01dfa07ac13933bf8eb1b5a96",
-86134
+"92f3bf312de646958b4cf93cb5ddc19b3bdcd843116a7f59cb92248395000fb1",
+86198
 ],
 "chars/Lucius/ULTIMATE.cns": [
-"523fca458b63d7af5f39dc355a235db8d0a0e0af8815ed4d69408183ce34067d",
-17176
+"5f1f09ebba6a9dfe45403ffdb1fd32a6c359f305fe7d7c368d5c7884732f7cef",
+17221
 ],
 "chars/Lucius/common1.cns": [
 "7e01de4bd3f4ac4bb118f466a75c12ff9dba898938d06beae23ee3fc3dceb680",
@@ -413,8 +413,8 @@
 56495
 ],
 "chars/Pedro/golpes.cns": [
-"93578a4f4d2cdae2ad1afa0db69aca819e5662eb59d0439e609ce999744d4333",
-365192
+"ee46d9d24d270889fde85f7b37a46a0b11436c6c71b91a035e22d6a267787af5",
+365211
 ],
 "chars/Pedro/movelist.dat": [
 "462cfea58f47717de8778522bb801129bd342a6cdd97a2cb108267f1fe8026e9",
@@ -713,8 +713,8 @@
 464
 ],
 "chars/Zoe/awakened.cns": [
-"22fbbdc9a60eb5145bf65375dad6cf2040f900a6127badc87a2cfd7934eeece3",
-293978
+"866594690ff8c08e1bb36628af8bfd067532dfdea7fb6095f8d8e26be80dad95",
+293997
 ],
 "chars/Zoe/blue.act": [
 "4a3df4036ca2ddefe5e8688f45647a56c4512558f2bbb147956f47ec972b173b",
@@ -737,8 +737,8 @@
 13408
 ],
 "chars/Zoe/zoe_super.cns": [
-"35c72c7686b5d82d4f46c71042226e57412d8c08e9f178cbc2fa5adee25127a7",
-259140
+"21d3cd592800c8eaf6e67bba939ea7a318836946762f884e972d72c034bbb3e2",
+259160
 ],
 "chars/Zonan/AI.cns": [
 "e838bf49164b3f5cfac65240d95cd7a14cb79cbafbce35bfca63f74c1b7c0b2f",
@@ -793,8 +793,8 @@
 69198
 ],
 "chars/Zonan/ldc.cns": [
-"dd156e37e4fbeb8e7570330a7f04152c86aa8ac3d6d4a3ebc8ed3a488f9506c3",
-37135
+"615ef94891aab9eaa101eecc00381596445b1dd57b34dd636e1840b6ab6b1486",
+37154
 ],
 "chars/Zonan/movelist.dat": [
 "93e0b5ee3856284369a51582bf6a068a2bc2243e1d983958e0c4305c79158815",
