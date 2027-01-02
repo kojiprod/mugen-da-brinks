@@ -1,8 +1,8 @@
 {
-"versao": 15,
-"nome": "1.6",
-"data": "2026-12-30",
-"nota": "Heinder Nemesis chegou! Corey não fica mais torto depois do supremo do Pedro.",
+"versao": 16,
+"nome": "1.61",
+"data": "2027-01-02",
+"nota": "IA de todos os personagens mais parelha, Saber parou de voar sem fim, D.Z com menos dano no P e no O, Montero com mais dano, telas novas",
 "launcher": [
 "54fd80c1aed74d761cbbb9eeed8dfc2cdd3975043fd687c02b59ea76b4e85f44",
 25175357
@@ -61,8 +61,8 @@
 768
 ],
 "chars/Corey/AI.cns": [
-"8e233f1cf0b1abb847eb7b2abaf736232756c580a720d8748e21785a05101624",
-22923
+"9bdd4afc344588f69f131e3b049ba1c37dd24babf3742d2d01ef92cfbd14b68d",
+25214
 ],
 "chars/Corey/Corey.air": [
 "0661841a2417ed3cb0797985c3e836b8c0bba385de4e9e16afc865b8069609a8",
@@ -121,12 +121,12 @@
 65945
 ],
 "chars/DZ/DZ.cmd": [
-"ff2b3736fb4c0da0826be7d534ba3e2bd8993d90668a83f32ae941db556c7161",
-24003
+"a215c19229b40613c29c1b4af3b5ef797d2129beffea96cdfb691847dc5cfa4b",
+24033
 ],
 "chars/DZ/DZ.cns": [
-"cd041d1479d2138e719c80c35b742f29bdfb1ca0d925aecc429287136c75b5a4",
-215296
+"2b863a29c60a7b177bfef7748d865d49eaa663d3ceb252bfe9cb7f16d70c6c59",
+215456
 ],
 "chars/DZ/DZ.def": [
 "eae83fe0bcfef5d25261cd0b56fea42a987998b11b9f79575a83105de5d5e26e",
@@ -221,8 +221,8 @@
 109486
 ],
 "chars/Evon/IA.cns": [
-"bc3655409a34f9ccc5864bd3ec2f137273c33e4045d401c99e248f8ddd96a7c5",
-27041
+"55a822b9f12f10e93322aaf33188bbaf4288e3e40af9dd1144673a24f33564dc",
+29597
 ],
 "chars/Evon/Supers.cns": [
 "d2cea2deff1d0dd0e53763e687c62258710dec7ac612323bcf6b1e306546d85a",
@@ -257,8 +257,8 @@
 248303
 ],
 "chars/Granger/Granger.cmd": [
-"ee05ad3b3e46096440c8103628f468bff759c853f293045a9410c5127e846cfd",
-23392
+"8c48eb8a23cd7f8e5e04bcc0da75cee6779370864bd76454e5ca2cd6882c871f",
+23416
 ],
 "chars/Granger/Granger.cns": [
 "d7b39ab1502abc7bf438c3e0791f8df2c15fb03f11ba8f2cb1168ef0aec24e7c",
@@ -269,8 +269,8 @@
 518
 ],
 "chars/Granger/Granger.sff": [
-"3a103c2728e0f2d3e149522b0303f60826809022e3bf48c80773bffb2114e9fb",
-11437432
+"51fccc1aa275ebb75b8917d917cd541517ebda2d2af9b0da5fcc936f4373d5c4",
+11430520
 ],
 "chars/Granger/Granger.snd": [
 "423b89c329f78f594e11e7708567d8fb6d49e792011e4984d1fd115f6d65be61",
@@ -285,24 +285,24 @@
 1402
 ],
 "chars/Heinder/Heinder.air": [
-"e46b331d83407042a3d3ef93de3ce4845355b6b7127af45efba206b5d31a23f1",
-143916
+"b2c5cd2afb7acf5bff362ef350740eeccba1037d6ad637b5b841679954329811",
+146368
 ],
 "chars/Heinder/Heinder.cmd": [
 "ec0bfc8a732366f908e2371a87560ba8f3f649ca4e7e106f81f4687621a0ded3",
 24560
 ],
 "chars/Heinder/Heinder.cns": [
-"cd65dedca4fc80197e7ce6e5e436aabdbc71a05410623020121197e3528a4e44",
-279122
+"6b366d88311523357e597ddb1f7185eb8a09be83b9467cc58f5355df282fb007",
+285516
 ],
 "chars/Heinder/Heinder.def": [
 "c0d52b069138bce686c7abdc3f5eaae043ce11fa9bf6f45a36b6b3bcf0b6ac80",
 449
 ],
 "chars/Heinder/Heinder.sff": [
-"592b9720498d118e706292ed308242bcb60b2eae1d50d648cbbe26c85fdb65af",
-12649218
+"943f05d910212d12432ce13690a7af7ce1a203cf5a3633f735ec73c96bb7e890",
+12696544
 ],
 "chars/Heinder/Heinder.snd": [
 "51c1e989ab03e51f9176689463f80867143165103246d64ad1aba61184aae3fa",
@@ -325,8 +325,8 @@
 768
 ],
 "chars/Lucius/IA.cns": [
-"eaec68c384425f17cb17d9603e56853fd3277562cdebfd7374518d7a7846a9a1",
-21621
+"36c23b4de3f7f702c0c6a0d2e1f5f490f411f83c339ebc8cf0177619d23061f9",
+24433
 ],
 "chars/Lucius/Lucius.air": [
 "abf00341ac9b16fad934a4b9732770fb3c1a9b9ef24f3411573a5c9edbb50bf5",
@@ -381,12 +381,12 @@
 286808
 ],
 "chars/Montero/=/cmd.cmd": [
-"0e2194381f7d79418bf48ecf8192a67be06d81fce914800b748fe0fc7639a1db",
-614509
+"f385c4dc6cceca3cc8a4b7f1240cce4df531899758402b97be89b001d74b66d7",
+615669
 ],
 "chars/Montero/=/main.cns": [
-"6bb29682df1784cd8157f547e9804c63e30bfa80dc1fcb832a87224d1c874148",
-251637
+"143b92c27f2c6ad0dbe6df7eef7226673f97aeba75cc1b6e38d6ce49c0b95382",
+251881
 ],
 "chars/Montero/=/movelist.dat": [
 "438a9efae27234cbf12ecd3f7cb86072c7b48f526beb08fca40cbda60ac74890",
@@ -409,8 +409,8 @@
 768
 ],
 "chars/Pedro/IA.cns": [
-"9b957cbf9598fc17ca0ba85df43c328393b60639f19bfdfa1cce459227edae87",
-5001
+"68c2befcbc8f3b467283679864e01756faf354000729eb5a2d39e110e6376946",
+6440
 ],
 "chars/Pedro/Pedro.air": [
 "469e77fc9119024b8b1204ed103f92e4951d10cacbf93f6402e8e56752b31091",
@@ -465,8 +465,8 @@
 50009
 ],
 "chars/Saber/IA.cns": [
-"6dd337f385ba4b61a2a9c4912d853c4885120b1a153d363207951b66265cbf6c",
-13487
+"df280a7059b37979f805aa2982b93cba64992b6b764b188c4fe9ca7cdde3ecd4",
+16214
 ],
 "chars/Saber/Saber.air": [
 "1b2b564a4c22e1e7ec708ce55bdd6bcd06f9884d5ad8cf273bff5b9c1ad74f1d",
@@ -533,8 +533,8 @@
 41433
 ],
 "chars/Tristan/IA.cns": [
-"b6ca734d78f693e0581e16619ef417da1b440b3e56f1aee54b8777700411dea2",
-16774
+"209007897a40de6716d4480763b494e9e1a12155b31c0989f4ba2553fd318f84",
+19462
 ],
 "chars/Tristan/Petalas.cns": [
 "627a4bd05e646f54532b479d3bf749f9c7730b4cbc1aca8aa3d20954506e1fa8",
@@ -589,8 +589,8 @@
 57378
 ],
 "chars/WONDER/IA.cns": [
-"dfd8c1fbdcbb096ce11a37a324bd3936d91e2fbddd36130e53e67f4095b482b8",
-21264
+"79795e9f8d6e5cd124bd8b34e5ea0dc85984cc327fcb8e24041e0c0d439b1bf7",
+23882
 ],
 "chars/WONDER/Supers.cns": [
 "e2956a48c12942119bffe254e8a853472bad90d3170ba602250f915eb4a3c4cc",
@@ -701,8 +701,8 @@
 27566
 ],
 "chars/Whypnir/common1.cns": [
-"dbb78a90f5772141a38b346dd2e5d3032189664d2f26e0b355b9d0284b92d41a",
-55909
+"df4dfef7ceb053eda05187e42b0a859ac0122d8acdd8a27bff535270245d171b",
+56038
 ],
 "chars/Whypnir/ending.def": [
 "74639c4f33f84efa60d06a2a33f01adfd69364e598fe1ce00571cdc2d1eff695",
@@ -773,8 +773,8 @@
 259160
 ],
 "chars/Zonan/AI.cns": [
-"e838bf49164b3f5cfac65240d95cd7a14cb79cbafbce35bfca63f74c1b7c0b2f",
-22139
+"193e6a7e3a119680b46f97ff5c5da38208be4764039ad6e93835a8d4b1598a76",
+24404
 ],
 "chars/Zonan/Zonan.act": [
 "f2e99a11854086b186cf6073eb1c1c0278466f86250e7cb1a800cdd5c8298155",
@@ -873,12 +873,12 @@
 1744910
 ],
 "data/brinks/select.def": [
-"cccb4b9bde9dc2c933afa975c77387b9c8598c1c793e3e5b8ce26e196124b4d2",
+"3044b78726f85ef23f8fe8603efdb6fd4d5cedae1e255bb2c2764609744628b5",
 1417
 ],
 "data/brinks/system.def": [
-"ea8e54dc4f1c292a70075bfa902da7965853fb1095d1466e659b71f3a432498f",
-21873
+"e3743d527d433a74f110a7467e668740321e0667bb30918220db5c0d2af2e1ad",
+21919
 ],
 "data/brinks/system.sff": [
 "7a15916ccb6dd9842c80ef3f88baaf95637286622f5d951c725dfa9698745c9f",
@@ -887,6 +887,22 @@
 "data/brinks/system.snd": [
 "07a6ccaebf2a37c90341ee8fbe232db2ee47a6dab206334a897fe0d61795dc3b",
 1559724
+],
+"data/brinks/telas.sff": [
+"314cc4900ed145460323e633c4a93b67849272b81d3c2d3767aee532c6cd9aba",
+48828015
+],
+"data/brinks/telas.snd": [
+"8f8ebc45edb1e8d88789c504cee82776407bfadd903a6239e621e771022e7e44",
+2863600
+],
+"data/brinks/telas_dados.lua": [
+"57418cd41d94993f45acda3b8fb9150c0da4a81e84f3ff7a65cb94add83ff447",
+32477
+],
+"data/brinks/telas_fundo.def": [
+"b354200a77d22bec18aeef200b4f3f87063da25f1a9664f7d97b21132ad16871",
+349
 ],
 "data/common.air": [
 "087f2d4eb9c8cfd3bb2e09d174066d96904e54559c204b69c5c07988fff8684c",
@@ -1059,6 +1075,10 @@
 "external/mods/brinks_online.lua": [
 "9fd7c04e2b319e37be489dd613d19d553e4964e028c63091ffdf005018c441c4",
 962
+],
+"external/mods/brinks_telas.lua": [
+"4cc52034aac316ee64b57855f6edca57c5fbb01dbfdd48eece3646137bc64f2a",
+127501
 ],
 "external/script/debug.lua": [
 "d74ac0065dd7b22f64e5d0eed0ba5e640745bb34618a12bf1dc409c85d527486",
